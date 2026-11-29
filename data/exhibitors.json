@@ -1,0 +1,2402 @@
+[
+ {
+  "slug": "robeanhood",
+  "name": "robeanhood",
+  "booth": "C48",
+  "category": "Coffee",
+  "summary": "Coffee Beans, Coffee Equipments, Coffee Cups, we provide everything for you",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_34_2x_80_fee87ed9b5.jpg"
+ },
+ {
+  "slug": "tfc-stronghold",
+  "name": "TFC / Stronghold",
+  "booth": "C6",
+  "category": "Coffee Equipments",
+  "summary": "Distributor of Tools for Coffee Excellence",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_6_2x_80_copy_c73930578e.jpg"
+ },
+ {
+  "slug": "teknologi-kopi-indonesia",
+  "name": "Teknologi Kopi Indonesia",
+  "booth": "C38",
+  "category": "Coffee Equipments",
+  "summary": "Empowering Indonesia's Coffee Industry through Innovation and Technology. Official Distributor of PUQ Coffee and Barsetto Coffee in Indonesia",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_28_2x_80_aa9bf38c02.jpg"
+ },
+ {
+  "slug": "els-coffee",
+  "name": "EL'S COFFEE GROUP",
+  "booth": "C33",
+  "category": "Coffee",
+  "summary": "\"PT Sari Alami, a subsidiary of CV Antara Saudara, has been exporting Indonesian green coffee beans worldwide since 1987, serving renowned customers such as Nestlé and Jacobs Douwe Egberts.\n\nIn 2012, PT Sari Alami launched EL’S COFFEE, offering premium coffee sourced from various regions across Indonesia, including Lampung, Aceh, Mandheling, Java, Bali, Toraja, and Papua. Today, EL’S Coffee Group operates more than 50 outlets across Indonesia.\n\nCommitted to quality and innovation, PT Sari Alami delivers premium Indonesian coffee through carefully selected beans and expert roasting, bringing Indonesia’s rich coffee heritage, authentic flavors, and consistent quality to domestic and international markets.\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_25_2x_80_99c3c31a92.jpg"
+ },
+ {
+  "slug": "votrro-coffee-roastery",
+  "name": "VOTRRO Coffee Roastery",
+  "booth": "A17",
+  "category": "Coffee",
+  "summary": "VOTRRO Coffee bergerak dalam bidang Coffee Roastery dan menjual Peralatan-Peralatan Kopi untuk Cafe maupun Rumahan",
+  "instagram": "https://www.instagram.com/votrro.coffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_fa5a19a399.jpg"
+ },
+ {
+  "slug": "terve-chocolate",
+  "name": "terve chocolate",
+  "booth": "A50",
+  "category": "Non-Coffee",
+  "summary": "🍫 Indonesian Bean to Bar",
+  "instagram": "https://www.instagram.com/tervechocolate/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_5c07f60141.jpg"
+ },
+ {
+  "slug": "the-room",
+  "name": "The room",
+  "booth": "C116",
+  "category": "Coffee",
+  "summary": "The Room is a dream coffee space envisioned by Ryan Wibawa. A heartfelt place built to create lasting experiences. Through a thoughtfully curated coffee selection, we invite people to explore different origins, flavors, and expressions of coffee. At its heart, The Room brings people together through the craft of brewing, the baristas, and the conversations that happen around each cup. A gathering spot where people meet, stories unfold, and community naturally forms.",
+  "instagram": "https://www.instagram.com/thisistheroom/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_80_2x_80_ff9ed2b4ca.jpg"
+ },
+ {
+  "slug": "dumpling-mertua",
+  "name": "Dumpling Mertua",
+  "booth": "F13",
+  "category": "Food and Beverages",
+  "summary": "Dimsum and Noodles",
+  "instagram": "https://www.instagram.com/dumplingmertua?lqvp=YnI3OHAzMWptMXJy",
+  "website": "http://www.dumplingmertua.com",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_13_2x_80_copy_c1edfd41a0.jpg"
+ },
+ {
+  "slug": "150-coffee-garden",
+  "name": "150 coffee garden",
+  "booth": "C94-C95",
+  "category": "Coffee",
+  "summary": "\"150 Coffee Garden is a coffee shop and lifestyle brand located in Bandung that brings together the joy of drinking coffee, the warmth of nature, and the comfort of meaningful connections.\n\nInspired by the concept of a garden, 150 Coffee Garden creates a welcoming space where people can slow down, enjoy quality beverages, connect with others, and experience something beyond just a cup of coffee.\"",
+  "instagram": "https://www.instagram.com/150coffeegarden",
+  "website": "https://150coffeegarden.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_66_2x_80_762506f8ce.jpg"
+ },
+ {
+  "slug": "bentara-coffee-company",
+  "name": "Bentara Coffee Company",
+  "booth": "C99",
+  "category": "Coffee",
+  "summary": "Coffee.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_104_2x_80_7f11dbf11d.jpg"
+ },
+ {
+  "slug": "sj-globalindo",
+  "name": "Sudi Jaya Globalindo",
+  "booth": "A21",
+  "category": "Coffee Equipments",
+  "summary": "Experience make difference",
+  "instagram": "https://www.instagram.com/sj_globalindo/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_497be1b00b.jpg"
+ },
+ {
+  "slug": "heypeko",
+  "name": "Heypeko",
+  "booth": "F11",
+  "category": "Food and Beverages",
+  "summary": "F&B brand specializing in practical, Japanese-style convenience food geared toward office workers and mall-goers in the Greater Jakarta (Jabodetabek) area",
+  "instagram": "https://www.instagram.com/heypeko.id?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw%3D%3D",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_11_2x_80_copy_7694c8653c.jpg"
+ },
+ {
+  "slug": "kopikina",
+  "name": "kopikina",
+  "booth": "C84-85",
+  "category": "Coffee",
+  "summary": "\"Kopikina is more than just a specialty coffee brand. it’s a creative meeting point where coffee, music, art, and community culture come together. \n\nBuilt around the idea that coffee is a universal language, Kopikina celebrates individuality, creativity, and the subcultures that shape our everyday lives from underground music scenes and visual arts to street culture, design, and everything in between.\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_60_2x_80_169238aa8a.jpg"
+ },
+ {
+  "slug": "haveltea",
+  "name": "haveltea",
+  "booth": "C69-C70",
+  "category": "Non-Coffee",
+  "summary": "HAVELTEA , Artisan Indonesian Tea Experience a curated collection of artisan teas from the highland tea estates of Java and Sumatra.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_50_2x_80_ab1e9682f3.jpg"
+ },
+ {
+  "slug": "tutu",
+  "name": "tutu",
+  "booth": "C39",
+  "category": "Food and Beverages",
+  "summary": "A Beverage Ingredients Company",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_29_2x_80_c19d770243.jpg"
+ },
+ {
+  "slug": "roti-macan",
+  "name": "roti macan",
+  "booth": "B14",
+  "category": "Non-Coffee",
+  "summary": "Roti Macan | Sejak 2019",
+  "instagram": "https://www.instagram.com/rotimacan/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_14_2x_80_b658c5005a.jpg"
+ },
+ {
+  "slug": "freds-chicken",
+  "name": "Fred's Chicken",
+  "booth": "F24",
+  "category": "Food and Beverages",
+  "summary": "Freshly Fried Goodness",
+  "instagram": "https://www.instagram.com/thefredschicken/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_24_2x_80_d21e439444.jpg"
+ },
+ {
+  "slug": "paddle-brew-coffee-roasters",
+  "name": "Paddle Brew Coffee Roasters",
+  "booth": "C137",
+  "category": "Coffee",
+  "summary": "Paddle Brew is a specialty coffee roastery and academy bringing exceptional coffees and professional SCA and CQI education. Our curated coffees selection showcase distinctive exotic lots including Colombia and Guatemala. Through our coffee academy, we deliver SCA courses in Roasting, Sensory Skills, and Q Grading, alongside CQI training in coffee quality processing, connecting origin, craft, and professional learning across the industry.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_93_2x_80_95439f82ae.jpg"
+ },
+ {
+  "slug": "oomo-bakery",
+  "name": "oomo bakery",
+  "booth": "Z15",
+  "category": "Dessert",
+  "summary": "SOURDOUGH BASED SHOKUPAN",
+  "instagram": "https://www.instagram.com/oomobakery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_14_2x_80_34167f4b0a.jpg"
+ },
+ {
+  "slug": "two-hands-full",
+  "name": "Two Hands Full",
+  "booth": "B21",
+  "category": "Coffee",
+  "summary": "We are a small quality-focused roastery based in Bandung. Our goal is to present exceptional coffee that brings better return to producers.",
+  "instagram": "https://www.instagram.com/thf.coffee/",
+  "website": "https://thfcoffee.com",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_21_2x_80_b4ce4e2d8c.jpg"
+ },
+ {
+  "slug": "nucleus-indonesia",
+  "name": "nucleus indonesia",
+  "booth": "C7",
+  "category": "Coffee Equipments",
+  "summary": "Nucleus Coffee Tools Indonesia 🇲🇨",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_8_2x_80_copy_992e0c6125.jpg"
+ },
+ {
+  "slug": "morning-person-roastery",
+  "name": "Morning Person Roastery",
+  "booth": "A13",
+  "category": "Coffee",
+  "summary": "Creating Champion Home Brewer",
+  "instagram": "https://www.instagram.com/morningpersoncoffeeroaster.ddg/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_fecc980b59.jpg"
+ },
+ {
+  "slug": "ska-indonesia-coffee-hub",
+  "name": "SKA - Indonesia Coffee Hub",
+  "booth": "Sponsor 2",
+  "category": "Coffee",
+  "summary": "INDONESIA’S COFFEE HUB\n\"Sharing the grace of nature\"",
+  "instagram": "https://www.instagram.com/skacommodity/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_2_2x_80_copy_bae0ff3328.jpg"
+ },
+ {
+  "slug": "the-yummiest-ever",
+  "name": "The Yummiest Ever",
+  "booth": "Z1",
+  "category": "Dessert",
+  "summary": "We are here to become the ultimate game changer for dessert in Indonesia.",
+  "instagram": "https://www.instagram.com/theyummiestever/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_1_2x_80_fab95bc305.jpg"
+ },
+ {
+  "slug": "common-grounds-roastery",
+  "name": "Common Grounds Roastery",
+  "booth": "C89",
+  "category": "Coffee",
+  "summary": "Common Grounds is a specialty coffee company built by people who compete with the best in the world. We bring that same standard to everything we serve. Behind it all are people who've spent years mastering their craft and still treat every batch, every shot and every plate like it's the one that counts. That's how we've always worked: no rest for the wicked.",
+  "instagram": "https://www.instagram.com/commongroundsid",
+  "website": "https://www.commongrounds.co.id/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_63_2x_80_e0b8ac48d0.jpg"
+ },
+ {
+  "slug": "squeaky",
+  "name": "squeaky",
+  "booth": "A51-A52",
+  "category": "Coffee Equipments",
+  "summary": "Creating Tools born from problems🇹🇭",
+  "instagram": "https://www.instagram.com/squeaky.coffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_ce544bf1b4.jpg"
+ },
+ {
+  "slug": "bankitwangi",
+  "name": "bankitwangi",
+  "booth": "C61",
+  "category": "Coffee",
+  "summary": "Bankitwangi is an Indonesian premium organic tea brand established in 2015 by Bukit Sari Plantation. Rooted in Indonesia's rich tea heritage, we are committed to producing exceptional organic teas from carefully cultivated and organically certified plantations.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_44_2x_80_996dbd30a8.jpg"
+ },
+ {
+  "slug": "hytte-roastery",
+  "name": "Hytte Roastery",
+  "booth": "A12",
+  "category": "Coffee",
+  "summary": "히떼 로스터리",
+  "instagram": "https://www.instagram.com/hytte_roastery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_af560f467d.jpg"
+ },
+ {
+  "slug": "runchise",
+  "name": "RUNCHISE",
+  "booth": "A40",
+  "category": "Coffee Equipments",
+  "summary": "Franchise & Restaurant Management System",
+  "instagram": "https://www.instagram.com/runchise/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_b3231fc4f6.jpg"
+ },
+ {
+  "slug": "rly-coffee",
+  "name": "rly coffee",
+  "booth": "C67",
+  "category": "Coffee",
+  "summary": "coffee",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_48_2x_80_57ad4e53f2.jpg"
+ },
+ {
+  "slug": "breville",
+  "name": "Breville",
+  "booth": "A19",
+  "category": "Coffee Equipments",
+  "summary": "Australia’s #1 Espresso Coffee Machine Brand",
+  "instagram": "https://www.instagram.com/brevilleindonesia/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_55aab31d0f.jpg"
+ },
+ {
+  "slug": "fukami-matcha-bar",
+  "name": "Fukami Matcha Bar",
+  "booth": "F9",
+  "category": "Tea",
+  "summary": "Matcha",
+  "instagram": "https://www.instagram.com/fukami_matchabar/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_9_2x_80_copy_37cc6500b9.jpg"
+ },
+ {
+  "slug": "djournal-coffee",
+  "name": "Djournal Coffee",
+  "booth": "O1",
+  "category": "Coffee",
+  "summary": "Brewing 100% Indonesian Arabica to make every day exciting",
+  "instagram": "https://www.instagram.com/djournalcoffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_12_2x_80_copy_2_a39bebefb2.jpg"
+ },
+ {
+  "slug": "bloom-coffee-project",
+  "name": "Bloom Coffee Project x Constant Roastery",
+  "booth": "A47",
+  "category": "Coffee",
+  "summary": "Focused in Coffee Processing at Origin.",
+  "instagram": "https://www.instagram.com/bloomcoffeeproject/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_91029efcb1.jpg"
+ },
+ {
+  "slug": "sen-matcha-x-opal-coffee-indonesia",
+  "name": "SEN Matcha X Opal Coffee Indonesia",
+  "booth": "C132",
+  "category": "Coffee",
+  "summary": "End to end supplier of coffee and matcha",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_89_2x_80_42a1715a10.jpg"
+ },
+ {
+  "slug": "maharaja-coffee-roaster",
+  "name": "Maharaja Coffee Roaster",
+  "booth": "Sponsor 3",
+  "category": "Coffee",
+  "summary": "Brand Roastery Coffee yang menghadirkan beragam pilihan kopi berkualitas dari berbagai daerah Nusantara (Indonesia) dengana mutu specialty. Pemilihan biji kopi yang cermat, teknologi roasting modern, dan profil sangrai yang terkontrol, kami berkomitmen menjaga karakter autentik, aroma, serta cita rasa setiap kopi.",
+  "instagram": "https://www.instagram.com/maharaja.coffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_3_2x_80_copy_2_0deda8e69c.jpg"
+ },
+ {
+  "slug": "mie-kangkung-kite",
+  "name": "mie kangkung kite",
+  "booth": "F21",
+  "category": "Food and Beverages",
+  "summary": "SPESIALIS MIE KANGKUNG HALAL PREMIUM ENAK",
+  "instagram": "https://www.instagram.com/miekangkungkite/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_21_2x_80_601ca39e6e.jpg"
+ },
+ {
+  "slug": "navva-coffee-roasters",
+  "name": "Navva Coffee Roasters",
+  "booth": "C115",
+  "category": "Coffee",
+  "summary": "Navva is a Jakarta coffee company. We roast coffee, supply cafés with beans, ingredients, and equipment, and welcome guests at our own outlets. We want to build a lasting coffee ecosystem that connects businesses, products, and people — creating opportunities to grow together.",
+  "instagram": "https://www.instagram.com/navvacoffeeroasters/?hl=en",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_79_2x_80_26346c6a5a.jpg"
+ },
+ {
+  "slug": "phothicc",
+  "name": "PhoThicc",
+  "booth": "F8",
+  "category": "Food and Beverages",
+  "summary": "Not made in Vietnam",
+  "instagram": "https://www.instagram.com/phothicc/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_8_2x_80_copy_9fd5a9a82a.jpg"
+ },
+ {
+  "slug": "roemah-koffie",
+  "name": "Roemah Koffie Member of Rai",
+  "booth": "O2",
+  "category": "Coffee",
+  "summary": "Exploring The World Through Indonesian Coffee\n#ExploreCublakSuweng",
+  "instagram": "https://www.instagram.com/roemahkoffie/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_4_2x_80_copy_2_7f678d328b.jpg"
+ },
+ {
+  "slug": "omahloka",
+  "name": "omahloka",
+  "booth": "F15",
+  "category": "Food and Beverages",
+  "summary": "homegrown comfort food & coffee",
+  "instagram": "https://www.instagram.com/omahloka.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_15_2x_80_104e1dfda5.jpg"
+ },
+ {
+  "slug": "uncle-tetsu",
+  "name": "Uncle Tetsu",
+  "booth": "F17",
+  "category": "Food and Beverages",
+  "summary": "Uncle Tetsu is a Japanese cheesecake brand loved for its signature fluffy, soft, and melt-in-your-mouth cheesecake. Made with quality ingredients and Japanese craftsmanship, every Uncle Tetsu cheesecake delivers a light, delicate sweetness and an irresistibly jiggly texture.",
+  "instagram": "https://www.instagram.com/uncletetsuindonesia/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_17_2x_80_847ce89a66.jpg"
+ },
+ {
+  "slug": "the-nodoka",
+  "name": "the nodoka",
+  "booth": "A41",
+  "category": "Tea",
+  "summary": "Organic Japanese Tea Powder",
+  "instagram": "https://www.instagram.com/thenodoka/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_bba03a73f1.jpg"
+ },
+ {
+  "slug": "trace-roasting-co",
+  "name": "Trace Roasting Co.",
+  "booth": "A44",
+  "category": "Coffee",
+  "summary": "2020 Australia International Coffee Awards 🥈",
+  "instagram": "https://www.instagram.com/traceroastingco/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_6767fb2a86.jpg"
+ },
+ {
+  "slug": "l-coffee-roaster",
+  "name": "L COFFEE ROASTER",
+  "booth": "C5",
+  "category": "Coffee",
+  "summary": "Some Good Sh*t Made From Love",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_5_2x_80_copy_762e0aa211.jpg"
+ },
+ {
+  "slug": "tiga-sapi",
+  "name": "Tiga Sapi",
+  "booth": "A56-A58",
+  "category": "Non-Coffee",
+  "summary": "Selamat Datang di Akun Official Tiga Sapi\nBikin Apapun Jadi Lebih Lezat #TigaSapiAja",
+  "instagram": "https://www.instagram.com/lezatnyatigasapi/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_980a90ca0b.jpg"
+ },
+ {
+  "slug": "kopi-mandja",
+  "name": "kopi mandja",
+  "booth": "C138-C139",
+  "category": "Coffee",
+  "summary": "Kopi Mandja adalah jaringan kedai kopi lokal yang memadukan kekayaan tradisi dua budaya—Simalungun dan Jawa—sebagai refleksi dari kisah perjalanan sang pendiri. Mengusung konsep crop-to-cup, Kopi Mandja menyajikan biji kopi single origin Simalungun pilihan yang diproses secara mandiri melalui fasilitas greenhouse bersama petani lokal di Simalungun dan disangrai langsung di roastery kami di Bandung. Hingga kini, Kopi Mandja terus bertumbuh menghadirkan cita rasa kopi nusantara yang autentik di sekitar 25 gerai yang tersebar di Indonesia",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_94_2x_80_0b3f037508.jpg"
+ },
+ {
+  "slug": "kojoyo",
+  "name": "KOJOYO",
+  "booth": "A24",
+  "category": "Coffee",
+  "summary": "Biji Kopi (greenbean) pilihan dengan cita rasa yang khas",
+  "instagram": "https://www.instagram.com/ko_jo_yo/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_8a71a582db.jpg"
+ },
+ {
+  "slug": "harken",
+  "name": "Harken Roastery",
+  "booth": "C8",
+  "category": "Coffee",
+  "summary": "Specialty Coffee Roastery",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_10_2x_80_d01c347210.jpg"
+ },
+ {
+  "slug": "kopiteori",
+  "name": "kopiteori",
+  "booth": "A34",
+  "category": "Coffee",
+  "summary": "🏆 Home of Indonesia Cup Tasters Champion 2019",
+  "instagram": "https://www.instagram.com/kopiteori/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_e94fb6a737.jpg"
+ },
+ {
+  "slug": "here-for-a-friend",
+  "name": "Here for a Friend",
+  "booth": "A1",
+  "category": "Coffee",
+  "summary": "A cozy and friendly coffee space for a friend!",
+  "instagram": "https://www.instagram.com/coffee.forafriend/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Here_for_a_friend_9abc75412f.jpg"
+ },
+ {
+  "slug": "rise-coffee",
+  "name": "RISE COFFEE",
+  "booth": "A8",
+  "category": "Coffee",
+  "summary": "Progressive Coffee® based in Bangkok, TH",
+  "instagram": "https://www.instagram.com/risecoffee.th/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_ceb57c74c8.jpg"
+ },
+ {
+  "slug": "burno-coffee",
+  "name": "Burno Coffee",
+  "booth": "C102",
+  "category": "Coffee",
+  "summary": "Coffee.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_70_2x_80_31399f5678.jpg"
+ },
+ {
+  "slug": "eureka-toffin-indonesia",
+  "name": "Eureka (Toffin Indonesia)",
+  "booth": "B11",
+  "category": "Coffee Equipments",
+  "summary": "More than a century at the service of your passion\nBrought to you by @toffin.id",
+  "instagram": "https://www.instagram.com/eurekagrinder.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_27ede5be1d.jpg"
+ },
+ {
+  "slug": "voya",
+  "name": "voya",
+  "booth": "C130-C131",
+  "category": "Ingredients",
+  "summary": "ingredients",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_88_2x_80_45de65d3a3.jpg"
+ },
+ {
+  "slug": "wombats-coffee",
+  "name": "wombats coffee",
+  "booth": "A42",
+  "category": "Coffee",
+  "summary": "Nothing special, just an espresso bar",
+  "instagram": "https://www.instagram.com/wombatscoffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_93580b0d35.jpg"
+ },
+ {
+  "slug": "madmilk-japanese-bakery",
+  "name": "Madmilk Japanese Bakery",
+  "booth": "Z14",
+  "category": "Dessert",
+  "summary": "MadMILK is a Japanese bakery brand bringing a unique twist to everyday bread through its signature soft and fluffy Japanese Milk Buns.",
+  "instagram": "https://www.instagram.com/madmilkbakery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_13_2x_80_b244c39a93.jpg"
+ },
+ {
+  "slug": "lumeee-patisserie",
+  "name": "Lumeé Patisserie",
+  "booth": "Z5",
+  "category": "Dessert",
+  "summary": "Specialized in muffins and madeleines",
+  "instagram": "https://www.instagram.com/lumee.patisserie/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_4_2x_80_4b6d72d595.jpg"
+ },
+ {
+  "slug": "outu",
+  "name": "outu",
+  "booth": "F18",
+  "category": "Food and Beverages",
+  "summary": "Makanan Bangka Indonesia",
+  "instagram": "https://www.instagram.com/outu.id/",
+  "website": "https://www.outu.co.id/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_18_2x_80_03930e368c.jpg"
+ },
+ {
+  "slug": "acaraki",
+  "name": "Acaraki",
+  "booth": "C122,C129",
+  "category": "Non Coffee",
+  "summary": "\"As a traditional spice herb, herbal medicine from generation to generation has been believed by the Indonesian people as a potion for health. The term “jamu” comes from the ancient Javanese language, namely “jampi” which means mantra/prayer, and “oesodo” which means health.\n\nThe term Acaraki comes from the Madhawapura inscription, an inscription containing records of professions. Written in it about the title Abhasana for clothes makers, Angawari as a pot maker, and Acaraki as a herbal concoction.\n\nTo preserve Indonesian culture, Acaraki is here to reintroduce the value of herbal medicine in people’s lives. By adapting coffee, tea, and matcha, Acaraki strives to present herbal medicine from a different point of view.\"",
+  "instagram": "https://www.instagram.com/acaraki.jamu/",
+  "website": "https://acaraki.com/en/home/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_83_2x_80_99da836633.jpg"
+ },
+ {
+  "slug": "onward-coffee-company",
+  "name": "Onward Coffee Company",
+  "booth": "C114, C119",
+  "category": "Coffee",
+  "summary": "Coffee.",
+  "instagram": "https://www.instagram.com/onwardcoffeecompany/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_78_2x_80_b2ca3eef3b.jpg"
+ },
+ {
+  "slug": "sakara-kopi-bali",
+  "name": "Sakara Kopi Bali",
+  "booth": "C56",
+  "category": "Coffee",
+  "summary": "\"Sakara Brewlab is a space for coffee exploration—a place where we explore how variety, process, technique, and creativity can open up new possibilities in experiencing coffee.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_40_2x_80_e2a1377578.jpg"
+ },
+ {
+  "slug": "bakpaonya-koko",
+  "name": "BAKPAONYA KOKO",
+  "booth": "Z3",
+  "category": "Dessert",
+  "summary": "The home of creative, premium, and halal bakpaos in town",
+  "instagram": "https://www.instagram.com/bakpaonyakoko/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_3_2x_80_0d01d34631.jpg"
+ },
+ {
+  "slug": "cleo",
+  "name": "cleo",
+  "booth": "Sponsor 12",
+  "category": "Non-Coffee",
+  "summary": "Murni Airnya Segar Rasanya\n#1 Pelopor Air Murni dengan Teknologi Nano Filter di Indonesia",
+  "instagram": "https://www.instagram.com/cleopurewater/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_10_2x_80_copy_2_5ee8ec41c3.jpg"
+ },
+ {
+  "slug": "fugol-coffee-roasters",
+  "name": "Fugol Coffee Roasters",
+  "booth": "B9",
+  "category": "Coffee",
+  "summary": "Fugol is a Bandung-based coffee roastery founded in 2019. Inspired by the words Future and Goals, we are driven by a vision to make great coffee more accessible through carefully selected beans, thoughtful roasting, and consistent quality. We believe great coffee is not only about what's in the cup, but also about the people we share it with. Great Coffee for Great People.",
+  "instagram": "https://www.instagram.com/fugolcoffeeroasters/",
+  "website": "https://fugolcoffeeroasters.com",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_9_2x_80_aabd3a7699.jpg"
+ },
+ {
+  "slug": "brwn-coffee",
+  "name": "brwn coffee",
+  "booth": "C86",
+  "category": "Coffee",
+  "summary": "\"BRWN Coffee is a neighborhood coffee shop in Citra 8, Jakarta Barat, built around one simple idea: specialty coffee should be for everyone.\nWe believe good coffee doesn't have to be intimidating, complicated, or exclusive. Whether you're a coffee enthusiast looking to explore new flavors, someone curious about specialty coffee, or simply looking for your everyday cup, BRWN is a space where everyone feels welcome.\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_61_2x_80_547cd62087.jpg"
+ },
+ {
+  "slug": "organa",
+  "name": "Organa",
+  "booth": "Sponsor 8",
+  "category": "Coffee Equipments",
+  "summary": "Organa - Stevia-based Products",
+  "instagram": "https://www.instagram.com/organa_id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_7_2x_80_copy_2_c7a0391147.jpg"
+ },
+ {
+  "slug": "tuang-coffee",
+  "name": "Tuang Coffee",
+  "booth": "A20",
+  "category": "Coffee",
+  "summary": "First Class Coffee from Flores Island",
+  "instagram": "https://www.instagram.com/tuangcoffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_835b87be69.jpg"
+ },
+ {
+  "slug": "maeko",
+  "name": "maeko",
+  "booth": "Z6",
+  "category": "Dessert",
+  "summary": "First Cheesecake Sando 🥇",
+  "instagram": "https://www.instagram.com/hi.maeko/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_5_2x_80_df53d56add.jpg"
+ },
+ {
+  "slug": "southpaw-coffee-studio",
+  "name": "Southpaw Coffee Studio",
+  "booth": "C14",
+  "category": "Coffee",
+  "summary": "Coffee Roastery",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_12_2x_80_9a6f0fb934.jpg"
+ },
+ {
+  "slug": "the-espresso-lab",
+  "name": "The Espresso Lab",
+  "booth": "C19-C20",
+  "category": "Coffee",
+  "summary": "The Espresso Lab is a Dubai-born artisan coffee company founded by Emirati entrepreneur Ibrahim Al Mallouhi, driven by a passion for craftsmanship, authenticity, and innovation. Dedicated to pushing the boundaries of specialty coffee, we carefully source exceptional coffees from around the world, working to highlight the unique characteristics of every origin through meticulous roasting and brewing. Combining tradition, creativity, and continuous experimentation, we strive to create extraordinary coffee experiences while celebrating the journey from farm to cup.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_18_2x_80_042d3dd7ab.jpg"
+ },
+ {
+  "slug": "pasarteh",
+  "name": "pasarteh",
+  "booth": "C127-C128",
+  "category": "Tea",
+  "summary": "\"Since 2017, we have partnered with Indonesian tea plantations to source tea directly from growers. As demand for tea-based drinks grows, we help cafés, restaurants, hotels and tea brands introduce new teas and on-trend drinks that appeal to their customers.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_87_2x_80_e4550025b8.jpg"
+ },
+ {
+  "slug": "the-coffee-folks-indonesia",
+  "name": "The Coffee Folks Indonesia",
+  "booth": "C27-C28",
+  "category": "Coffee",
+  "summary": "Specialty Coffee Machine Distributor",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_21_2x_80_8546a02125.jpg"
+ },
+ {
+  "slug": "woca",
+  "name": "woca",
+  "booth": "A54",
+  "category": "Non-Coffee",
+  "summary": "Since 2010 | Coffee, Chocolate & Cookies\nTaste of a Great Heritage",
+  "instagram": "https://www.instagram.com/woca_id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_ef972e4296.jpg"
+ },
+ {
+  "slug": "solm",
+  "name": "SOLM",
+  "booth": "B6",
+  "category": "Coffee Equipments",
+  "summary": "Built for Business, Loved at Home!\nMesin kopi & equipment berkualitas\nSupport cafe, UMKM & rumahan",
+  "instagram": "https://www.instagram.com/solmofficial.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_6_2x_80_b8f61eed8d.jpg"
+ },
+ {
+  "slug": "seporsi-mie-kari",
+  "name": "Seporsi Mie Kari",
+  "booth": "F26",
+  "category": "Food and Beverages",
+  "summary": "\"Kami percaya kebahagiaan bisa datang dari hal-hal sederhana. Seporsi Mie Kari hadir untuk jadi pengingat kalau momen-momen kecil bisa punya arti yang besar.",
+  "instagram": "https://www.instagram.com/seporsimiekari?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_26_2x_80_a36138050a.jpg"
+ },
+ {
+  "slug": "ellenka-professional",
+  "name": "Ellenka Professional",
+  "booth": "Sponsor 1",
+  "category": "Coffee Equipments",
+  "summary": "Provide quality ingredients and tailored taste solutions to help foodservice businesses create, innovate, and grow.",
+  "instagram": "https://www.instagram.com/ellenkaprofessional/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_1_2x_80_copy_6585bc29b1.jpg"
+ },
+ {
+  "slug": "herd-coffee-roaster",
+  "name": "Herd Coffee Roaster",
+  "booth": "B7",
+  "category": "Coffee",
+  "summary": "Specialty coffee roaster since 2016, supply to more than 400+ partners in Indonesia & South East Asia",
+  "instagram": "https://www.instagram.com/herd.bdg/",
+  "website": "https://www.herdcoffeeroaster.com",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_7_2x_80_cd59f3cec5.jpg"
+ },
+ {
+  "slug": "we-coffee-roaster",
+  "name": "WE COFFEE ROASTER",
+  "booth": "C76-C77",
+  "category": "Coffee Equipments",
+  "summary": "\"WE Coffee Roaster merupakan produsen mesin roasting kopi asal Indonesia yang didirikan pada tahun 2010 oleh Wiliam Edison. Dengan pengalaman lebih dari 16 tahun di industri kopi, WE Coffee Roaster berfokus pada pengembangan dan produksi mesin roasting kopi berkualitas serta penyediaan solusi kebutuhan industri kopi bagi para pelaku usaha, roastery, dan profesional kopi.\n\nTidak hanya menghadirkan teknologi dan inovasi melalui produk mesin roasting, WE Coffee Roaster juga aktif berkontribusi dalam pengembangan sumber daya manusia melalui WE Coffee Academy sebagai wadah edukasi dan pelatihan kopi. Selain itu, melalui program WE Kopi Kolaborasi, WE turut membangun jaringan dan komunitas petani serta prosesor kopi dari berbagai daerah di Indonesia untuk mendorong potensi kopi Nusantara agar semakin dikenal dan memiliki daya saing di pasar global.\n\nMelalui inovasi, edukasi, dan kolaborasi, WE Coffee Roaster berkomitmen untuk terus berkontribusi dalam membangun dan mengembangkan ekosistem industri kopi Indonesia.\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_54_2x_80_e62eb8af8c.jpg"
+ },
+ {
+  "slug": "the-creator-coffee",
+  "name": "The Creator Coffee",
+  "booth": "A6",
+  "category": "Coffee",
+  "summary": "Home Coffee Roaster - Yogyakarta",
+  "instagram": "https://www.instagram.com/thecreatorcoffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_6b67768ed5.jpg"
+ },
+ {
+  "slug": "cocomade",
+  "name": "Cocomade",
+  "booth": "Z17",
+  "category": "Dessert",
+  "summary": "Dessert Thai Coconut Crepe",
+  "instagram": "https://www.instagram.com/eatcocomade/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_16_2x_80_decb3c9c10.jpg"
+ },
+ {
+  "slug": "anomali-coffee",
+  "name": "anomali coffee",
+  "booth": "B8",
+  "category": "Coffee",
+  "summary": "Lagi Musim Buah🍊\nIndonesia Coffee Curator\nKopi Asli Indonesia since 2007",
+  "instagram": "https://www.instagram.com/anomalicoffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_8_2x_80_c6b5bc70d6.jpg"
+ },
+ {
+  "slug": "toko-siboni",
+  "name": "toko siboni",
+  "booth": "Z11",
+  "category": "Dessert",
+  "summary": "Toko Siboni Pumpkin Cinnamon Rolls",
+  "instagram": "https://www.instagram.com/siboni.jkt/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_10_2x_80_796c14144e.jpg"
+ },
+ {
+  "slug": "hana-roastery",
+  "name": "Hana Roastery",
+  "booth": "C83,90",
+  "category": "Coffee",
+  "summary": "Coffee",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_59_2x_80_9178bb38aa.jpg"
+ },
+ {
+  "slug": "restopresso",
+  "name": "RESTOPRESSO",
+  "booth": "C123-C124",
+  "category": "Coffee Equipments",
+  "summary": "COFFEE EQUIPMENT DISTRIBUTORS",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_84_2x_80_0098db7bd0.jpg"
+ },
+ {
+  "slug": "libre-roastery",
+  "name": "Libre roastery",
+  "booth": "A45",
+  "category": "Coffee",
+  "summary": "Liberate Taste, Elevate Coffee",
+  "instagram": "https://www.instagram.com/libreroastery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_111f2fe01f.jpg"
+ },
+ {
+  "slug": "tana-papua-coffee-roastery",
+  "name": "Tana Papua Coffee Roastery",
+  "booth": "A23",
+  "category": "Coffee",
+  "summary": "Coffee & Roastery",
+  "instagram": "https://www.instagram.com/tanapapua_roastery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_5dfb3d68ff.jpg"
+ },
+ {
+  "slug": "36homecult",
+  "name": "36 Homecult",
+  "booth": "F12",
+  "category": "Food and Beverages",
+  "summary": "36📫",
+  "instagram": "https://www.instagram.com/36.homecult/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_12_2x_80_copy_ba57bbdd14.jpg"
+ },
+ {
+  "slug": "coffee-beyond-borders-and-terra-nusa",
+  "name": "Coffee Beyond Borders & Terra Nusa",
+  "booth": "C112-C113",
+  "category": "Coffee",
+  "summary": "Coffee.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_77_2x_80_90ddc23473.jpg"
+ },
+ {
+  "slug": "larb-thai",
+  "name": "Larb Thai",
+  "booth": "F30",
+  "category": "Food and Beverages",
+  "summary": "Authentic thai food",
+  "instagram": "https://www.instagram.com/larbthaiid/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_30_2x_80_copy_6fbca66c63.jpg"
+ },
+ {
+  "slug": "vision-color-sorter",
+  "name": "VISION COLOR SORTER",
+  "booth": "C78-C79",
+  "category": "Coffee Equipments",
+  "summary": "Profil kami menjual mesin color sorter untuk komoditi kopi dan bisa untuk komoditi biji bijan lain nya",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_55_2x_80_4220f6af1b.jpg"
+ },
+ {
+  "slug": "makmur-jaya-coffee-roasters",
+  "name": "Makmur Jaya Coffee Roasters",
+  "booth": "B16",
+  "category": "Coffee",
+  "summary": "Established in 2018, Makmur Jaya Coffee is a reputable coffee company founded in Bandung. Our commitment to quality and excellence has garnered us a loyal customer base and recognition in the coffee industry.",
+  "instagram": "https://www.instagram.com/makmurjayacoffee/",
+  "website": "https://makmurjayacoffee.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_16_2x_80_f6c01a0c50.jpg"
+ },
+ {
+  "slug": "kurokoffee",
+  "name": "kurokoffee",
+  "booth": "C103",
+  "category": "Coffee",
+  "summary": "coffee.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_71_2x_80_6294b14b9c.jpg"
+ },
+ {
+  "slug": "sekutu-roastery",
+  "name": "Sekutu Roastery",
+  "booth": "C80",
+  "category": "Coffee",
+  "summary": "\"Sekutu Roastery began in 2018, as part of a growing curiosity around coffee and everything that exists around it. Roasting became a way for us to spend more time with coffee, to understand its origins, its character, and the subtle changes that happen along the way. Over time, it became less about chasing a particular idea of what coffee should be, and more about staying curious about what it could become.\n\nWe continue to roast, explore, and make coffee in our own way.\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_56_2x_80_9be8fc1f35.jpg"
+ },
+ {
+  "slug": "xbloom",
+  "name": "xbloom",
+  "booth": "C67",
+  "category": "Coffee",
+  "summary": "\"The ultimate machine specialty coffee, with a grinder, brewer, and scale seamlessly integrated in one design. \n\nImagine barista-level pour-over at\nhome.\n\nWith beans from the world's finest roasters and regions, our all-in-one system brings it all together and transforms`'every brew into something extraordinary.\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_48_2x_80_5f5d2e373f.jpg"
+ },
+ {
+  "slug": "loveramics",
+  "name": "loveramics",
+  "booth": "C18",
+  "category": "Coffee Equipments",
+  "summary": "Official Distributor in Indonesia",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_17_2x_80_142cd23865.jpg"
+ },
+ {
+  "slug": "ikape",
+  "name": "IKAPE",
+  "booth": "A39",
+  "category": "Coffee Equipments",
+  "summary": "Official IKAPE Indonesia 🇮🇩\nPremium Coffee Equipment",
+  "instagram": "https://www.instagram.com/ikape_indonesia/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_e70f46c90b.jpg"
+ },
+ {
+  "slug": "terroir-idn",
+  "name": "Terroir.IDN",
+  "booth": "A37",
+  "category": "Coffee",
+  "summary": "Terroir.IDN by Terroir Lab",
+  "instagram": "https://www.instagram.com/terroir.idn/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_6aa5adb73d.jpg"
+ },
+ {
+  "slug": "drinkology-gate",
+  "name": "Drinkology Gate",
+  "booth": "C126",
+  "category": "Coffee Equipments",
+  "summary": "Drinkology Gate merupakan kurator tumbler premium dari brand kelas dunia (STTOKE & Revomax). Dilengkapi layanan custom engraving untuk menciptakan merchandise eksklusif dan berkelas bagi identitas brand maupun kebutuhan corporate gifting Anda.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_86_2x_80_2c81fea3ea.jpg"
+ },
+ {
+  "slug": "animo-bakery",
+  "name": "animo bakery",
+  "booth": "Z13",
+  "category": "Dessert",
+  "summary": "Specializing in Artisan Sourdough Bakery & Crafted Dish 🥐",
+  "instagram": "https://www.instagram.com/animobakery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_12_2x_80_1e02694654.jpg"
+ },
+ {
+  "slug": "matchamu",
+  "name": "Matchamu",
+  "booth": "B13",
+  "category": "Tea",
+  "summary": "\"A house of matcha and other flavour beverage products.\nProvides healthier and high-quality products and services in FMCG\"",
+  "instagram": "https://www.instagram.com/matchamu_tea",
+  "website": "https://matchamu.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_13_2x_80_4ceda80729.jpg"
+ },
+ {
+  "slug": "kenken-superfries",
+  "name": "Kenken Superfries",
+  "booth": "F3",
+  "category": "Food and Beverages",
+  "summary": "🧀 with Tasty Super Cheese Sauce",
+  "instagram": "https://www.instagram.com/kenken.superfries/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_3_2x_80_copy_1b161a1dfd.jpg"
+ },
+ {
+  "slug": "seduh-pertama",
+  "name": "Seduh Pertama",
+  "booth": "C4",
+  "category": "Coffee",
+  "summary": "✨ Customize personal gift",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_4_2x_80_copy_6a8ccca38d.jpg"
+ },
+ {
+  "slug": "point-coffee",
+  "name": "point coffee",
+  "booth": "C50-C51",
+  "category": "Coffee",
+  "summary": "coffee",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_36_2x_80_9cb330ddc3.jpg"
+ },
+ {
+  "slug": "eight-tarts",
+  "name": "EIGHT TARTS",
+  "booth": "Z7",
+  "category": "Dessert",
+  "summary": "Eight Tarts is a premium artisanal bakery specializing in Portuguese egg tarts, crafted with buttery, flaky pastry, rich creamy custard, and thoughtfully curated flavors using quality ingredients.",
+  "instagram": "http://instagram.com/eight.tarts",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_6_2x_80_a4d3f02b97.jpg"
+ },
+ {
+  "slug": "jack-runner-roastery",
+  "name": "Jack Runners Roastery",
+  "booth": "A2",
+  "category": "Coffee",
+  "summary": "Jack Runners Roastery was founded in 2012 in Bandung, driven by a passion for quality, consistency, and collaboration. We believe exceptional coffee is built through the dedication of everyone behind every bean, from farmers and processors to roasters and baristas. Our commitment remains to source responsibly, roast with precision, and deliver coffee that celebrates the people and craftsmanship behind every cup.",
+  "instagram": "https://www.instagram.com/jrroastery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_d15b8da784.jpg"
+ },
+ {
+  "slug": "tatido-coffee-roasters",
+  "name": "ta.ti.do coffee roasters",
+  "booth": "C111",
+  "category": "Coffee",
+  "summary": "Ta.ti.do was born from a simple belief. Coffee should enhance moments, not compete with them. Each batch is roasted with intention, developed for balance, clarity, and quiet depth. Refined, yet approachable.",
+  "instagram": "https://www.instagram.com/ta.ti.do/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_76_2x_80_6fda6f536c.jpg"
+ },
+ {
+  "slug": "toko-kopi-ali",
+  "name": "Toko Kopi Ali",
+  "booth": "C1",
+  "category": "Coffee",
+  "summary": "Toko Kopi Ali adalah Sebuah Toko Kopi yang berasal dari Provinsi Sumatera Selatan Indonesia yang menyajikan menu kopi yang berasal dari 100 % Biji Kopi Asli Sumatera Selatan",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_1_2x_80_copy_aa15245785.jpg"
+ },
+ {
+  "slug": "58-roastery",
+  "name": "58 Roastery",
+  "booth": "A7",
+  "category": "Coffee",
+  "summary": "COFFEE SHOP & ROASTERY",
+  "instagram": "https://www.instagram.com/58_roastery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_96f784565d.jpg"
+ },
+ {
+  "slug": "matcha-dept",
+  "name": "matcha dept.",
+  "booth": "B25",
+  "category": "Non-Coffee",
+  "summary": "All things matcha, carefully brought together.",
+  "instagram": "https://www.instagram.com/matchadept.idn/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_25_2x_80_95b8099fae.jpg"
+ },
+ {
+  "slug": "sunday-batch",
+  "name": "Sunday Batch",
+  "booth": "Z4",
+  "category": "Dessert",
+  "summary": "Every batch is crafed with coriosity",
+  "instagram": "https://www.instagram.com/sundaybatchid/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_20_2x_80_f9337d89c5.jpg"
+ },
+ {
+  "slug": "pt-espresso-italia",
+  "name": "pt. espresso italia",
+  "booth": "B23",
+  "category": "Coffee Equipments",
+  "summary": "One-Stop Solution for Coffee & Gelato\nMachines • Training • Consulting • After-Sales\nSince 2006",
+  "instagram": "https://www.instagram.com/espressoitalia_id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_23_2x_80_fc86ef7bf4.jpg"
+ },
+ {
+  "slug": "naked-dough",
+  "name": "Naked Dough",
+  "booth": "F10",
+  "category": "Food and Beverages",
+  "summary": "Naked Dough - Just very very good cookies",
+  "instagram": "https://www.instagram.com/naked.dough/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_10_2x_80_copy_ebe8bd1448.jpg"
+ },
+ {
+  "slug": "rotaryana",
+  "name": "Rotaryana",
+  "booth": "B24",
+  "category": "Coffee Equipments",
+  "summary": "Equipping Indonesia's Hospitality Industry\nKitchen | Coffee | Laundry Solutions",
+  "instagram": "https://www.instagram.com/rotaryana/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_24_2x_80_088868dc28.jpg"
+ },
+ {
+  "slug": "pisang-goreng-madu-bu-nanik",
+  "name": "PISANG GORENG MADU BU NANIK",
+  "booth": "Z10",
+  "category": "Dessert",
+  "summary": "PISANG GORENG MADU PERTAMA DI INDONESIA",
+  "instagram": "https://www.instagram.com/pisanggorengmadubunanik/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_9_2x_80_61296c914b.jpg"
+ },
+ {
+  "slug": "one-two-cups",
+  "name": "one two cups",
+  "booth": "C52",
+  "category": "Coffee Equipments",
+  "summary": "One Two Cups adalah merek lokal Indonesia yang menghadirkan peralatan kopi, teh, dan dapur berkualitas tinggi dengan harga ramah kantong dan desain yang estetis. Didirikan pada tahun 2019, kami hadir untuk membawa pengalaman #BikinKopiDiRumahAlaCafe",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_37_2x_80_8f2be51916.jpg"
+ },
+ {
+  "slug": "hayati-coffee-roaster",
+  "name": "Hayati Coffee Roaster",
+  "booth": "C23-C24",
+  "category": "Coffee",
+  "summary": "🥈 IBC - ICC MLNG 23\n🥈ICTC - ICE EAST REG YK 22",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_19_2x_80_2118550a02.jpg"
+ },
+ {
+  "slug": "ubru-kopi",
+  "name": "ubru kopi",
+  "booth": "C3",
+  "category": "Coffee Equipments",
+  "summary": "• Alat kopi dan Single origin coffee roaster lokal\n• Platform belajar kopi Home Brewers",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_9_2x_80_copy_51fb4f7710.jpg"
+ },
+ {
+  "slug": "madin-indonesia",
+  "name": "madin indonesia",
+  "booth": "C10",
+  "category": "Coffee Equipments",
+  "summary": "Madin is a multifunctional beverage processor, engineered in Taiwan to simplify beverage preparation. Combining blending, tea extraction, shaking, and milk foaming in one machine, Madin delivers consistent quality, efficiency, and endless beverage possibilities.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_11_2x_80_2f34200857.jpg"
+ },
+ {
+  "slug": "froco",
+  "name": "froco",
+  "booth": "C134-C135",
+  "category": "Coffee Equipments",
+  "summary": "Coffee roasting machine",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_91_2x_80_eca592832e.jpg"
+ },
+ {
+  "slug": "ang-patisserie",
+  "name": "Ang patisserie",
+  "booth": "F22",
+  "category": "Food and Beverages",
+  "summary": "Ang Patisserie pays homage to simplicity, artisanal feel, and the love of high quality ingredients. We offer various of French-Japanese inspired baked goods.",
+  "instagram": "https://www.instagram.com/angpatisserie.atelier/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_22_2x_80_c53c9103ff.jpg"
+ },
+ {
+  "slug": "coffee-partner-international",
+  "name": "Coffee Partner International",
+  "booth": "C71",
+  "category": "Coffee",
+  "summary": "Coffee Partner International is a Greenbean Company based in Jakarta, Indonesia. Driven by our passion for exploration and quality, we aim to connect people with remarkable coffee experiences while celebrating the diversity, uniqueness, and richness of coffee origins around the world.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_51_2x_80_1de52c77b3.jpg"
+ },
+ {
+  "slug": "sematjam-coffee-roastery",
+  "name": "Sematjam Coffee Roastery",
+  "booth": "A9",
+  "category": "Coffee",
+  "summary": "Coffee Roastery & Vegan Nusantara Food",
+  "instagram": "https://www.instagram.com/sematjam_id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_b8aa25644b.jpg"
+ },
+ {
+  "slug": "crustyloaf",
+  "name": "crustyloaf",
+  "booth": "Z20",
+  "category": "Dessert",
+  "summary": "No Preservatives, Gut Friendly🥖",
+  "instagram": "https://www.instagram.com/crustyloaf.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_19_2x_80_71df16a7e3.jpg"
+ },
+ {
+  "slug": "mesin-kafe-dan-service",
+  "name": "Mesin Kafe dan Service",
+  "booth": "B5",
+  "category": "Coffee Equipments",
+  "summary": "𝐐𝐮𝐚𝐥𝐢𝐭𝐲 𝐈𝐧 𝐒𝐞𝐫𝐯𝐢𝐜𝐞⁣⁣\nOfficial Authorized Importer for La Marzocco, Modbar, Mazzer, Marco, Loring, Bellwether, IKAWA, Gaggia, and more",
+  "instagram": "https://www.instagram.com/mesinkafe/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_5_2x_80_d113a96611.jpg"
+ },
+ {
+  "slug": "mahorahora",
+  "name": "Mahorahora",
+  "booth": "C100-C101",
+  "category": "Coffee Ingredients",
+  "summary": "Mahorahora Organic Arenga Palm Sugar, Pure, Tastier and Healthier Sweetener",
+  "instagram": "https://www.instagram.com/mahorahora.gulaaren/?hl=en",
+  "website": "https://www.mahorahora.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_69_2x_80_c06ba960a0.jpg"
+ },
+ {
+  "slug": "mogul-burger",
+  "name": "mogul burger",
+  "booth": "F25",
+  "category": "Food and Beverages",
+  "summary": "🍔Homemade Bun • 100% Beef Patty",
+  "instagram": "https://www.instagram.com/mogul.burger/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_25_2x_80_a05ba741fb.jpg"
+ },
+ {
+  "slug": "paper-roastery",
+  "name": "Paper Roastery",
+  "booth": "A15",
+  "category": "Coffee",
+  "summary": "Experiments, observations, and quiet moments behind the... \nmore",
+  "instagram": "https://www.instagram.com/paper.roastery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_05f47db103.jpg"
+ },
+ {
+  "slug": "lou-patisserie",
+  "name": "Lou Patisserie",
+  "booth": "Z16",
+  "category": "Dessert",
+  "summary": "Our brand is a celebration of innovation, creativity, and warm vibes, offering a unique pastry experience that transcends the ordinary.",
+  "instagram": "https://www.instagram.com/lou_jkt/",
+  "website": "https://www.loupatisserie.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_15_2x_80_e709612e27.jpg"
+ },
+ {
+  "slug": "etece",
+  "name": "ETECE ROASTERY",
+  "booth": "C2",
+  "category": "Coffee",
+  "summary": "Coffee roastery dari yogyakarta",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_3_2x_80_copy_e0b74aa9f2.jpg"
+ },
+ {
+  "slug": "sinarmas-land",
+  "name": "Sinarmas Land",
+  "booth": "Sponsor 13",
+  "category": "Non-Coffee",
+  "summary": "The largest and most diversified property developer in Indonesia.",
+  "instagram": "https://www.instagram.com/sinarmas_land/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_11_2x_80_copy_2_d0883320f4.jpg"
+ },
+ {
+  "slug": "wone-cafe-and-patisserie",
+  "name": "WONE CAFE & PATISSERIE",
+  "booth": "Z12",
+  "category": "Dessert",
+  "summary": "first in indonesia mochi wrapped basque cheesecake & basque cheesecake specialist",
+  "instagram": "https://www.instagram.com/wonecafe.jkt/",
+  "website": "https://wonecafe.com",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_11_2x_80_619d9376a1.jpg"
+ },
+ {
+  "slug": "the-first-harvest",
+  "name": "The First Harvest",
+  "booth": "A11",
+  "category": "Non-Coffee",
+  "summary": "From First Pick to First Sip",
+  "instagram": "https://www.instagram.com/thefirstharvest_/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_d0e60bfbfc.jpg"
+ },
+ {
+  "slug": "wildkaffee",
+  "name": "wildkaffee",
+  "booth": "C16",
+  "category": "Coffee",
+  "summary": "Coffee Shop",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_13_2x_80_a8ff96aef9.jpg"
+ },
+ {
+  "slug": "arc-by-ratio-coffee-brewers",
+  "name": "ARC by Ratio Coffee Brewers",
+  "booth": "B2",
+  "category": "Coffee",
+  "summary": "A Roasting Company - Specialty Coffee Roasters & Craft Coffee Experiences",
+  "instagram": "https://www.instagram.com/arcbyratio/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_2_2x_80_b6119ef850.jpg"
+ },
+ {
+  "slug": "drama-coffee-and-roastery",
+  "name": "Drama Coffee & Roastery",
+  "booth": "B10",
+  "category": "Coffee",
+  "summary": "Drama Coffee & Roastery is a modern coffee roaster founded in 2018, created to bring a fresh and meaningful experience to Indonesia’s vibrant coffee culture.",
+  "instagram": "https://www.instagram.com/dramaroastery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_10_2x_80_37542295a8.jpg"
+ },
+ {
+  "slug": "davinci-gourmet",
+  "name": "DaVinci Gourmet",
+  "booth": "B1",
+  "category": "Beverages",
+  "summary": "DaVinci Gourmet is a premium beverage solutions brand offering high-quality syrups, sauces, and ingredients to inspire creativity and help businesses craft innovative, exceptional drinks.",
+  "instagram": "https://www.instagram.com/davincigourmet/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_1_2x_80_1dcf70afbc.jpg"
+ },
+ {
+  "slug": "fumidai-specialty-coffee",
+  "name": "Fumidai Specialty Coffee",
+  "booth": "A53",
+  "category": "Coffee",
+  "summary": "𝗪𝗵𝗲𝗿𝗲 𝗲𝘃𝗲𝗿𝘆 𝗰𝘂𝗽 𝗶𝘀 𝗮𝗻 𝗲𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲.",
+  "instagram": "https://www.instagram.com/ss.fumidai/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_2480f9aeb7.jpg"
+ },
+ {
+  "slug": "maire-bakery",
+  "name": "Mairé Bakery",
+  "booth": "F7",
+  "category": "Food and Beverages",
+  "summary": "Chiffon Cake Specialist",
+  "instagram": "https://www.instagram.com/mairebakery/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_7_2x_80_copy_a46c18acc4.jpg"
+ },
+ {
+  "slug": "the-good-seeds-co",
+  "name": "the good seeds.co",
+  "booth": "C82",
+  "category": "Coffee",
+  "summary": "The Good Seeds is a  coffee roastery established since 2025. the team behind it has more than 10 years experience in coffee , we specialize in roasted coffee and selection of green coffee. if you would like to try our coffee, you can come to our cafe in Kelapa Gading , North Jakarta",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_58_2x_80_b26ffcefca.jpg"
+ },
+ {
+  "slug": "pomona",
+  "name": "pomona",
+  "booth": "C55",
+  "category": "Ingredients",
+  "summary": "Pomona adalah brand sirup minuman berkualitas yang menghadirkan beragam pilihan rasa untuk menciptakan kreasi minuman yang unik, segar, dan menyenangkan. Cocok digunakan untuk berbagai kebutuhan, mulai dari minuman rumahan, mocktail, soda, teh, hingga kreasi minuman di kafe dan bisnis F&B.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_39_2x_80_f9fc67bb0e.jpg"
+ },
+ {
+  "slug": "roti-puter",
+  "name": "roti puter",
+  "booth": "Z18",
+  "category": "Dessert",
+  "summary": "Roti Puter, diperkaya rasa dari sudut kecil Kota Hujan.",
+  "instagram": "https://www.instagram.com/rotiputer/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_17_2x_80_e9883605e8.jpg"
+ },
+ {
+  "slug": "tuku",
+  "name": "toko kopi tuku",
+  "booth": "B12",
+  "category": "Coffee",
+  "summary": "Bagian dari MAKA Group",
+  "instagram": "https://www.instagram.com/tokokopituku/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_12_2x_80_8ccf4e0774.jpg"
+ },
+ {
+  "slug": "paperknot-coffee",
+  "name": "paperknot coffee",
+  "booth": "A46",
+  "category": "Coffee Equipments",
+  "summary": "Paper knot coffee 紙結咖啡",
+  "instagram": "https://www.instagram.com/paperknot.coffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_71f21cc612.jpg"
+ },
+ {
+  "slug": "smoking-barrels-craft-coffee",
+  "name": "Smoking Barrels Craft Coffee",
+  "booth": "C109",
+  "category": "Coffee",
+  "summary": "\"Presented as a modern, crafted, and elegant specialty coffee brand. Since its establishment in 2015, Smoking Barrels aims to promote specialty coffee beans and high-grade from various origins.\n\nWe are highly selective in our process from bean to cup, as well as giving customer-oriented service. While our coffee beans are used by various coffee shops and restaurants, we are also honored and humbled to be the popular choice for home brewers all over the country.\"",
+  "instagram": "https://www.instagram.com/smkgbrrls/",
+  "website": "https://www.smokingbarrels.coffee/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_74_2x_80_3ee18c7201.jpg"
+ },
+ {
+  "slug": "pipiltin-cocoa",
+  "name": "Pipiltin Cocoa",
+  "booth": "C35-C36",
+  "category": "Non-Coffee",
+  "summary": "\"Pipiltin Cocoa is an Indonesian company that produces high-quality chocolate and chocolate derivatives, commonly known as “Fine Flavour Cocoa”.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_26_2x_80_3440476485.jpg"
+ },
+ {
+  "slug": "amakute-sweets",
+  "name": "Amakutè Sweets",
+  "booth": "F23",
+  "category": "Food and Beverages",
+  "summary": "Amakute is a modern Japanese sweets shop serving Japanese-inspired sweets, desserts, and beverages.",
+  "instagram": "https://www.instagram.com/amakute.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_22_2x_80_6fd746c1a1.jpg"
+ },
+ {
+  "slug": "forus-at-home",
+  "name": "forus at home",
+  "booth": "C29,C34",
+  "category": "Coffee Equipments",
+  "summary": "\"Discover coffee machines, equipment, and essentials to create your own coffee experience, wherever you are.\nForUs At Home – Discover Your Senses\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_22_2x_80_e690804afc.jpg"
+ },
+ {
+  "slug": "butter-baby",
+  "name": "Butter baby",
+  "booth": "Z8",
+  "category": "Dessert",
+  "summary": "Butter baby is a Jakarta-born dessert brand offering a variety of classic donuts, crunchy donuts, salt breads, and other sweet treats.",
+  "instagram": "https://www.instagram.com/butterbabyindonesia/",
+  "website": "http://butterbaby.co",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_7_2x_80_b4566a6739.jpg"
+ },
+ {
+  "slug": "vesper",
+  "name": "vesper",
+  "booth": "A38",
+  "category": "Coffee Equipments",
+  "summary": "☕ Coffee Tools | Untuk Home Brewer & Barista",
+  "instagram": "https://www.instagram.com/vesper.idn/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_d1eccc2244.jpg"
+ },
+ {
+  "slug": "picnic-sea-bites",
+  "name": "picnic sea bites",
+  "booth": "F28",
+  "category": "Food and Beverages",
+  "summary": "🌊Blessing From The Sea\n🌞Golden Crispy Bites, with tropical sauce",
+  "instagram": "https://www.instagram.com/picnicseabites/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_28_2x_80_copy_f3a4dbd9b5.jpg"
+ },
+ {
+  "slug": "suksestama-coffee",
+  "name": "suksestama coffee",
+  "booth": "A25",
+  "category": "Coffee",
+  "summary": "Brewing since 2023",
+  "instagram": "https://www.instagram.com/suksestamacoffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_a5bc002508.jpg"
+ },
+ {
+  "slug": "ukm-kemasan",
+  "name": "UKM Kemasan",
+  "booth": "B18",
+  "category": "Coffee Equipments",
+  "summary": "Welcome to UKM Kemasan, your trusted partner in your journey to success in the food and beverage business!",
+  "instagram": "https://www.instagram.com/ukmkemasancom/",
+  "website": "http://www.ukmkemasan.com",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_18_2x_80_fcffb14f87.jpg"
+ },
+ {
+  "slug": "suji-premium-handcrafted",
+  "name": "SUJI PREMIUM HANDCRAFTED",
+  "booth": "A3-A5",
+  "category": "Coffee Equipments",
+  "summary": "Indonesian-made handcrafted glassware and lifestyle products, thoughtfully designed with a focus on quality, craftsmanship, and timeless aesthetics.",
+  "instagram": "https://www.instagram.com/sujipremiumhandcrafted/",
+  "website": "https://suji.co.id/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Suji_Premium_Glass_027e76643b.jpg"
+ },
+ {
+  "slug": "knockbox-coffee-company",
+  "name": "Knockbox Coffee Company",
+  "booth": "C62",
+  "category": "Coffee",
+  "summary": "coffee company",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_45_2x_80_5ab08a0e30.jpg"
+ },
+ {
+  "slug": "captain-george-coffee-and-roastery",
+  "name": "CAPTAIN GEORGE COFFEE & ROASTERY",
+  "booth": "B15B",
+  "category": "Coffee",
+  "summary": "☕ Specialty Coffee + Roastery\n🏆 2025 WBrC Champion\n🔥 Easygoing yet meticulous.\n📍 Based | Shanghai • Guiyang",
+  "instagram": "https://www.instagram.com/captaingeorgecoffee_/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_15_2x_80_764eb99b60.jpg"
+ },
+ {
+  "slug": "heybrews",
+  "name": "Heybrews",
+  "booth": "C97.",
+  "category": "Coffee",
+  "summary": "Coffee Community.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_69_2x_80_01d6815fbb.jpg"
+ },
+ {
+  "slug": "rumah-sangrai-bloom",
+  "name": "rumah sangrai bloom",
+  "booth": "C81",
+  "category": "Coffee",
+  "summary": "Coffee",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_57_2x_80_479b73b4bc.jpg"
+ },
+ {
+  "slug": "airmas-air-manis",
+  "name": "Airmas Air Manis",
+  "booth": "A16",
+  "category": "Coffee Equipments",
+  "summary": "Mitra Manis Industri F&B & HORECA 🏆\nPremium Grade | Konsistensi Terjamin | Kapasitas Skala Besar",
+  "instagram": "https://www.instagram.com/gulairmas/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_f7a1ab3fad.jpg"
+ },
+ {
+  "slug": "mr-orange-and-ms-cane",
+  "name": "Mr. Orange & Ms Cane",
+  "booth": "F14",
+  "category": "Food and Beverages",
+  "summary": "Freshly Squeezed Orange Experience, 100% Real Orange and 100% Fresh Sugarcane Juice",
+  "instagram": "https://www.instagram.com/mrorange_mscane.id?jplx=MXZnc3FhMGpkenRndA==",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_14_2x_80_copy_a920f9dd7b.jpg"
+ },
+ {
+  "slug": "lets-go-gelato",
+  "name": "Let's Go Gelato",
+  "booth": "Z19",
+  "category": "Dessert",
+  "summary": "Let’s Go Gelato adalah artisan gelateria asal Bandung yang menghadirkan kebahagiaan di setiap suapan melalui perpaduan teknik pembuatan gelato Italia yang padat dan lembut",
+  "instagram": "https://www.instagram.com/letsgogelato?dmpr=MXA3cGpob3AyZ2dtbA==",
+  "website": "https://www.letsgogelato.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_18_2x_80_3201b168a4.jpg"
+ },
+ {
+  "slug": "kopi-nako-daur-baur",
+  "name": "kopi nako daur baur",
+  "booth": "C153",
+  "category": "Coffee Equipments",
+  "summary": "Kopi Nako adalah brand kedai kopi modern sejak tahun 2018 yang memadukan kekayaan warisan kopi Indonesia dengan desain serta budaya kontemporer, menghadirkan pengalaman unik dan hangat bagi para pecinta kopi.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_103_2x_80_copy_05dcd6df4d.jpg"
+ },
+ {
+  "slug": "matcia-matcha",
+  "name": "matcia matcha",
+  "booth": "A35",
+  "category": "Non-Coffee",
+  "summary": "The bear everyone's talking about 🧸🍵",
+  "instagram": "https://www.instagram.com/matcia.matcha/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_90cdcfd5c1.jpg"
+ },
+ {
+  "slug": "siroca",
+  "name": "siroca",
+  "booth": "C98",
+  "category": "Coffee machine",
+  "summary": "Coffee machine",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_68_2x_80_7817f02610.jpg"
+ },
+ {
+  "slug": "big-bike-cuanki",
+  "name": "Big Bite Cuanki",
+  "booth": "F20",
+  "category": "Food and Beverages",
+  "summary": "Bakso Cuanki Bandung",
+  "instagram": "https://www.instagram.com/bigbitecuankibybcb/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_20_2x_80_7793e22b86.jpg"
+ },
+ {
+  "slug": "minos",
+  "name": "minos",
+  "booth": "A18",
+  "category": "Coffee Equipments",
+  "summary": "minostaiwan",
+  "instagram": "https://www.instagram.com/minostaiwan/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_a8679a900e.jpg"
+ },
+ {
+  "slug": "proofed",
+  "name": "proofed",
+  "booth": "Z9",
+  "category": "Dessert",
+  "summary": "Best Premium Egg Tarts & Pastry in Town",
+  "instagram": "https://www.instagram.com/proofed.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_8_2x_80_2adc4278df.jpg"
+ },
+ {
+  "slug": "say-something-coffee",
+  "name": "Say Something Coffee",
+  "booth": "A33",
+  "category": "Coffee",
+  "summary": "Specialty Coffee Roaster\nEst 2015",
+  "instagram": "https://www.instagram.com/saysomething.coffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_c42092bc26.jpg"
+ },
+ {
+  "slug": "masakan-bu-marto",
+  "name": "OJ Smokehouse X Masakan Bu Marto",
+  "booth": "F5",
+  "category": "Food and Beverages",
+  "summary": "Tasty homemade food by @martaacnd",
+  "instagram": "https://www.instagram.com/masakanbumarto/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_5_2x_80_copy_6aa99f3212.jpg"
+ },
+ {
+  "slug": "brewxpress-pro",
+  "name": "Brewxpress pro",
+  "booth": "Sponsor 6",
+  "category": "Coffee Equipments",
+  "summary": "Coffee equipment",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_5_2x_80_copy_2_7667eaca05.jpg"
+ },
+ {
+  "slug": "a-roastworks",
+  "name": "A Roastworks",
+  "booth": "B20",
+  "category": "Coffee",
+  "summary": "A Roastworks is operated upon a single vision: No More Bad Coffee.",
+  "instagram": "https://www.instagram.com/a.roastworks",
+  "website": "https://aroastworks.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_20_2x_80_a291eaa8a9.jpg"
+ },
+ {
+  "slug": "matchae",
+  "name": "matchae",
+  "booth": "A49",
+  "category": "Non-Coffee",
+  "summary": "Your daily ritual Elevated 🌸💚",
+  "instagram": "https://www.instagram.com/matchae.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_12c7078536.jpg"
+ },
+ {
+  "slug": "timemore",
+  "name": "timemore",
+  "booth": "C149-C150",
+  "category": "Coffee Equipments",
+  "summary": "Timemore is a leading global specialty coffee equipment brand known for minimalist aesthetics, high-precision engineering, and reliable everyday brew tools.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_101_2x_80_copy_10988a05fd.jpg"
+ },
+ {
+  "slug": "ladetina-t-and-z",
+  "name": "Ladetina - T&Z",
+  "booth": "C74-C75",
+  "category": "Coffee Equipments",
+  "summary": "LADETINA and T&Z are professional coffee and tea equipment brands under Dazheng Group, a beverage equipment manufacturer established in 1996, specializing in research, development, and manufacturing. With a comprehensive range of independently developed commercial coffee and tea equipment, the company provides integrated solutions for cafés, restaurants, hotels, and beverage businesses, including bar-counter planning, menu development, and professional training. Supported by an international presence, local spare parts inventory, and dedicated after-sales services, LADETINA and T&Z deliver reliable equipment and complete beverage business solutions.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_53_2x_80_7095ad7ce7.jpg"
+ },
+ {
+  "slug": "tru-cha-royal-thai-tea-and-eggtart",
+  "name": "Tru Cha Royal Thai Tea & Eggtart",
+  "booth": "C91",
+  "category": "Tea",
+  "summary": "Tru Cha Royal Thai Tea & Eggtart",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_64_2x_80_8c9ec0c7f3.jpg"
+ },
+ {
+  "slug": "dillco-chocolate",
+  "name": "Dillco Chocolate & Dilltea Pureness",
+  "booth": "C145-C146",
+  "category": "Non-Coffee",
+  "summary": "Dillco chocolate brand artisan cokelat yang berfokus pada minuman dengan menggunakan cokelat dari seluruh kepulauan di Indonesia.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_98_2x_80_cfcd8b42a5.jpg"
+ },
+ {
+  "slug": "dripp",
+  "name": "dripp",
+  "booth": "C87-C88",
+  "category": "Coffee Ingredients",
+  "summary": "coffee ingredients",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_62_2x_80_3829e48e82.jpg"
+ },
+ {
+  "slug": "onehalf",
+  "name": "onehalf",
+  "booth": "C12",
+  "category": "Coffee",
+  "summary": "Roastery",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_14_2x_80_75c86d7949.jpg"
+ },
+ {
+  "slug": "miir",
+  "name": "miir",
+  "booth": "C44",
+  "category": "Coffee Equipments",
+  "summary": "coffee equipment",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_32_2x_80_810be76efc.jpg"
+ },
+ {
+  "slug": "santari",
+  "name": "santari",
+  "booth": "C40-C41",
+  "category": "Coffee Equipments",
+  "summary": "Santari Syrup",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_30_2x_80_4d193c58eb.jpg"
+ },
+ {
+  "slug": "the-biji-kopi",
+  "name": "the biji kopi",
+  "booth": "C42-C43",
+  "category": "Coffee Equipments",
+  "summary": "coffee equipments",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_31_2x_80_32ece91517.jpg"
+ },
+ {
+  "slug": "tanateh",
+  "name": "tanateh",
+  "booth": "F4",
+  "category": "Tea",
+  "summary": "Tanateh is a modern tea brand serving fun, flavorful drinks made with 100% Indonesian tea leaves.",
+  "instagram": "https://www.instagram.com/tanateh.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_4_2x_80_copy_414420b864.jpg"
+ },
+ {
+  "slug": "treetea",
+  "name": "Treetea",
+  "booth": "B17",
+  "category": "Tea",
+  "summary": "World's Finest Winning Tea",
+  "instagram": "https://www.instagram.com/treetea.id/",
+  "website": "https://www.treetea.co.id",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_17_2x_80_72044ee93d.jpg"
+ },
+ {
+  "slug": "santino",
+  "name": "santino",
+  "booth": "C92-C93",
+  "category": "Coffee Machine",
+  "summary": "Coffee Beans, Coffee Machine.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_65_2x_80_de8c3d8b3e.jpg"
+ },
+ {
+  "slug": "bakso-tjap-bima",
+  "name": "Bakso Tjap Bima",
+  "booth": "F27",
+  "category": "Food and Beverages",
+  "summary": "Bakso Tjap Bima menghadirkan bakso dengan cita rasa baru melalui kaldu iga rempah terkurasi dan daging sapi 100%.",
+  "instagram": "https://www.instagram.com/baksotjapbima/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_27_2x_80_16c136b931.jpg"
+ },
+ {
+  "slug": "tema-tea",
+  "name": "TEMA Tea",
+  "booth": "C110",
+  "category": "Tea",
+  "summary": "TEMA Tea brings you Indonesian artisan teas, directly-sourced Uji matcha, and teawares for your everyday rituals. Trusted by top hotels, restaurants, and specialty cafés, our teas are blended with natural botanicals, easy to brew at home, and made to be enjoyed from the first sip.",
+  "instagram": "https://www.instagram.com/tema_id/",
+  "website": "https://www.tema-tea.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_75_2x_80_27e238081c.jpg"
+ },
+ {
+  "slug": "green-coffee-dealer",
+  "name": "Green Coffee Dealer",
+  "booth": "C140-C141",
+  "category": "Coffee",
+  "summary": "\"Exotic Green Bean specialist\nHigh standard: Q Arabica Grader | Q Robusta Grader | Q Processing L2\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_95_2x_80_1bc16ffac9.jpg"
+ },
+ {
+  "slug": "orvia-gelato",
+  "name": "orvia",
+  "booth": "F6",
+  "category": "Food and Beverages",
+  "summary": "We share #storythroughflavors and serve you #feelgoodindulgence so we can #behappytogether",
+  "instagram": "https://www.instagram.com/orvia_id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_6_2x_80_copy_091a611692.jpg"
+ },
+ {
+  "slug": "koeslan-coffee-company",
+  "name": "Koeslan Coffee Company",
+  "booth": "C53-C54",
+  "category": "Coffee",
+  "summary": "coffee company",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_38_2x_80_18953f499d.jpg"
+ },
+ {
+  "slug": "arutala-coffee",
+  "name": "Arutala Coffee",
+  "booth": "C96",
+  "category": "Coffee",
+  "summary": "kopi yang berkomitmen menghadirkan pengalaman menikmati kopi berkualitas dengan karakter rasa yang konsisten dan berkesan. Melalui kurasi biji kopi pilihan serta proses penyeduhan yang terukur, Arutala Coffee memadukan kualitas, estetika, dan kehangatan dalam setiap sajian untuk menjadi bagian dari rutinitas maupun momen istimewa pelanggan.",
+  "instagram": "https://www.instagram.com/arutala.online.co?cnvx=NnM2M284eXlxbzdx",
+  "website": "https://arutalacoffee.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_67_2x_80_e5c6944b3b.jpg"
+ },
+ {
+  "slug": "plan-b-coffeeworks",
+  "name": "plan b coffeeworks",
+  "booth": "C57",
+  "category": "Coffee",
+  "summary": "Your neighborhood’s favorite specialty coffee",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_41_2x_80_1ff4844db7.jpg"
+ },
+ {
+  "slug": "biru",
+  "name": "biru",
+  "booth": "B3",
+  "category": "Coffee",
+  "summary": "Biru Roast is a Dubai-based specialty coffee roastery focused on premium, seasonally sourced coffees, precision roasting, and highlighting the unique character of every origin through simplicity, innovation, and craftsmanship.",
+  "instagram": "https://www.instagram.com/biruroast/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_3_2x_80_5466493cfb.jpg"
+ },
+ {
+  "slug": "ultra-coffee",
+  "name": "Ultra Coffee",
+  "booth": "C142-C143",
+  "category": "Coffee",
+  "summary": "coffee",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_96_2x_80_ffaebe93fd.jpg"
+ },
+ {
+  "slug": "kopi-es-tak-kie",
+  "name": "Kopi Es TAK KIE",
+  "booth": "A14",
+  "category": "Coffee",
+  "summary": "Kopi Es Tak Kie",
+  "instagram": "https://www.instagram.com/kopiestakkieglodok/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_89a334ca0a.jpg"
+ },
+ {
+  "slug": "axy-roastery",
+  "name": "Axy Roastery",
+  "booth": "C9",
+  "category": "Coffee",
+  "summary": "axy. is a specialty coffee roastery rooted in a passion for exploring coffee. From a wide range of lots, we pick only the extraordinary ones: coffees that truly express themselves. Our goal is to let each one shine in every cup.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_7_2x_80_copy_9f841de121.jpg"
+ },
+ {
+  "slug": "the-matcha-tasting-room",
+  "name": "The Matcha Tasting Room",
+  "booth": "C148",
+  "category": "Tea",
+  "summary": "matcha",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_100_2x_80_copy_6ba8c1d180.jpg"
+ },
+ {
+  "slug": "ult",
+  "name": "ULT.",
+  "booth": "C11",
+  "category": "Coffee",
+  "summary": "3rd Best Coffee in Asia!",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_16_2x_80_b7e8021414.jpg"
+ },
+ {
+  "slug": "cloudline-coffee-roasters",
+  "name": "Cloudline Coffee Roasters",
+  "booth": "C49",
+  "category": "Coffee",
+  "summary": "\"Cloudline Coffee Roasters is a specialty roastery run by the 2025 Indonesia Coffee Roasting Champion. Our name comes from \"\"jalur langit,\"\" a little reminder of answered prayers, and a hope that this place keeps being a blessing for everyone in it.\n\nA cup of coffee passes through a lot of hands before it gets to you. \"\"For everyone behind the cup\"\" is our way of saying thanks to all of them.\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_35_2x_80_9349f5795c.jpg"
+ },
+ {
+  "slug": "cleave-coffee-roastery",
+  "name": "Cleave Coffee Roastery",
+  "booth": "C133",
+  "category": "Coffee Equipments",
+  "summary": "coffee roastery",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_90_2x_80_2ea24c8946.jpg"
+ },
+ {
+  "slug": "plus-62-coffee",
+  "name": "+62 Coffee",
+  "booth": "C104-C105",
+  "category": "Coffee",
+  "summary": "+62 Coffee is a local coffee brand serving quality Indonesian coffee while bringing people together through coffee, community, and meaningful connections.",
+  "instagram": "https://www.instagram.com/plusenamdua.idn",
+  "website": "https://plusenamdua.id/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_72_2x_80_0e65d6bf80.jpg"
+ },
+ {
+  "slug": "sakha-coffee-roastery",
+  "name": "Sakha Coffee Roastery",
+  "booth": "C136",
+  "category": "Coffee",
+  "summary": "Sakha Coffee Roastery merupakan coffee roastery nomor 1 di Shopee yang fokus pada kualitas sangrai yang konsisten, varian rasa yang beragam, serta solusi kopi retail dan B2B untuk brewers maupun pelaku usaha kopi.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_92_2x_80_052b1a0d59.jpg"
+ },
+ {
+  "slug": "archers-coffee",
+  "name": "Archers Coffee",
+  "booth": "Sponsor 9",
+  "category": "Coffee",
+  "summary": "Archers is a Green Coffee Trader, Roastery, and certified SCA and CQI Coffee Academy.",
+  "instagram": "https://www.instagram.com/archers.ae/",
+  "website": "http://archerscoffee.com",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_8_2x_80_copy_2_a5ff44b972.jpg"
+ },
+ {
+  "slug": "headroom-coffee-x-teryco-roastery",
+  "name": "Headroom Coffee x Teryco Roasters",
+  "booth": "C65-C66",
+  "category": "Coffee",
+  "summary": "Teryco Roasters dan Headroom Coffee berkolaborasi di Jacoweek 2026 dengan konsep from beans to cup. Teryco menghadirkan beans hasil roasting, sementara Headroom Coffee mengolahnya menjadi sajian di cangkir. Kolaborasi ini mengajak pengunjung mengenal perjalanan kopi secara utuh, dari biji hingga cangkir.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_47_2x_80_7cd648ac3c.jpg"
+ },
+ {
+  "slug": "initial-coffee",
+  "name": "initial coffee",
+  "booth": "A48",
+  "category": "Coffee",
+  "summary": "\"Modern coffee... \nmore",
+  "instagram": "https://www.instagram.com/initialcoffee.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_2c626daecb.jpg"
+ },
+ {
+  "slug": "toffin",
+  "name": "toffin",
+  "booth": "Sponsor 10",
+  "category": "Coffee Equipments",
+  "summary": "F&B Business Made Easy",
+  "instagram": "https://www.instagram.com/toffin.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_9_2x_80_copy_2_8be866bd99.jpg"
+ },
+ {
+  "slug": "nod",
+  "name": "nod.",
+  "booth": "B22",
+  "category": "Coffee Equipments",
+  "summary": "INDONESIA’S FIRST SMART DRINK MAKER\nWITH 50+ BEVERAGE SELECTIONS\n\nFrom specialty coffee, tea, matcha, chocolate, to Indonesian\nherbal beverages, and more.",
+  "instagram": "https://www.instagram.com/why.nod?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==",
+  "website": "https://why-nod.com/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_22_2x_80_5d11455f11.jpg"
+ },
+ {
+  "slug": "coffeenatics",
+  "name": "coffeenatics",
+  "booth": "C37",
+  "category": "Coffee Equipments",
+  "summary": "Coffeenatics Group is an integrated coffee ecosystem consisting of three companies that operate across retail, production, and equipment distribution",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_27_2x_80_45b8b32010.jpg"
+ },
+ {
+  "slug": "newav",
+  "name": "newav",
+  "booth": "C13",
+  "category": "Coffee",
+  "summary": "Roastery",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_15_2x_80_4cf8a4cfbe.jpg"
+ },
+ {
+  "slug": "shakewagyu",
+  "name": "shake wagyu",
+  "booth": "F19",
+  "category": "Food and Beverages",
+  "summary": "ShakeWagyu",
+  "instagram": "https://www.instagram.com/shakewagyu/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_19_2x_80_b9aac8fdb0.jpg"
+ },
+ {
+  "slug": "the-coffee-room",
+  "name": "The Coffee Room",
+  "booth": "C144",
+  "category": "Coffee",
+  "summary": "The Coffee Room is a modern coffee destination offering a diverse selection of handcrafted beverages, from specialty coffee to matcha and other non-coffee favorites. We use premium specialty coffee beans to deliver quality in every cup, while also offering selected beans for coffee enthusiasts to enjoy at home.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_97_2x_80_8a098d81e8.jpg"
+ },
+ {
+  "slug": "kongpork",
+  "name": "kongpork",
+  "booth": "F29",
+  "category": "Food and Beverages",
+  "summary": "Legendary Juicy Pork Belly!\nSecret family recipe by Kwee Family\nOne bite, unforgettable flavor",
+  "instagram": "https://www.instagram.com/kongpork.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_29_2x_80_copy_d25c17decf.jpg"
+ },
+ {
+  "slug": "indofood-ice-cream",
+  "name": "Indofood Ice Cream",
+  "booth": "F2",
+  "category": "Food and Beverages",
+  "summary": "Ice Cream Product",
+  "instagram": "https://www.instagram.com/indofood.icecream/",
+  "website": "https://indofoodicecream.com",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_2_2x_80_copy_8c113526a0.jpg"
+ },
+ {
+  "slug": "delifru-flavor-expert",
+  "name": "DELIFRU FLAVOR EXPERT",
+  "booth": "Sponsor 7",
+  "category": "Coffee Equipments",
+  "summary": "\"It all started with our passion for high-quality food. CV Delifrutama Indonesia was founded in 2016 when we discovered the lack of premium syrup brands produced by local companies in Indonesia. Completed with our background in food technology, Delifru was established to provide international quality – gourmet syrup for restaurants, cafes, hotels and catering services while adjusting our products to better represent Indonesian flavors.",
+  "instagram": "https://www.instagram.com/delifru.id/",
+  "website": "https://delifru.co.id/id/about/",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_6_2x_80_copy_2_b1913714ed.jpg"
+ },
+ {
+  "slug": "kiara-coffee-goods",
+  "name": "Kiara Coffee Goods",
+  "booth": "B19",
+  "category": "Coffee",
+  "summary": "At Kiara Roastery, we curate, roast, and package high-quality coffee beans to highlight their distinctive flavors and stories.",
+  "instagram": "https://www.instagram.com/kiaracoffeegoods/",
+  "website": "http://www.kiararoastery.com",
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_19_2x_80_1eb5a92288.jpg"
+ },
+ {
+  "slug": "esperto",
+  "name": "esperto",
+  "booth": "C45-C46",
+  "category": "Coffee Equipments",
+  "summary": "\"Esperto Indonesia is an end-to-end coffee solutions provider offering specialty roasted coffee, commercial espresso machines and grinders, technical after-sales support, and barista education since 2009.\n\n\"",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_33_2x_80_6ee27e74bf.jpg"
+ },
+ {
+  "slug": "mhw-3bomber",
+  "name": "MHW-3BOMBER",
+  "booth": "C63-C64",
+  "category": "Coffee Equipments",
+  "summary": "coffee equipment",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_46_2x_80_5190e77658.jpg"
+ },
+ {
+  "slug": "sero",
+  "name": "sero",
+  "booth": "C25",
+  "category": "Coffee",
+  "summary": "SERO adalah brand ceramic tableware 100% kreasi lokal Indonesia. Setiap produk kami dibuat secara semi-handmade, memadukan presisi produksi dengan sentuhan tangan pengrajin. Hasilnya, tiap piece punya detail dan karakter yang sedikit berbeda, sehingga produk yang Anda miliki benar-benar unik.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_20_2x_80_1ae7f874af.jpg"
+ },
+ {
+  "slug": "wan-aroma",
+  "name": "Wan Aroma",
+  "booth": "A26",
+  "category": "Coffee",
+  "summary": "Cafe that serves Artisan Tea & Coffee Specialty , Founded by @anthonang",
+  "instagram": "https://www.instagram.com/wanaroma.coffeetea/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_af08ac6d04.jpg"
+ },
+ {
+  "slug": "korte-chocolate",
+  "name": "Korté Chocolate",
+  "booth": "C120-C121",
+  "category": "Chocolate",
+  "summary": "\"Korté Chocolate is a proudly Indonesian chocolate company with a global vision. Founded in Surabaya in 2014 with a mission to grow Indonesia’s drinking chocolate culture, Korté has since evolved into a brand dedicated to exploring the full potential of cacao.\n\nToday, we offer over 35 chocolate bar varieties, freshly ground single-origin chocolate beverages, and innovative cacao creations, including cacao tea and cacao milk tea.\n\nRooted in Indonesia’s rich cacao heritage, we sources its cacao from diverse regions across the archipelago, including Borneo, West Java, Bali, Papua, Sumba, and Sulawesi.\n\nThrough continuous innovation, Korté Chocolate celebrates Indonesian cacao, redefines the chocolate experience, and brings Indonesia’s chocolate culture to the global stage.\"",
+  "instagram": "https://www.instagram.com/kortechocolate?gwpx=Y2d5eHF3ZG83bng2&utm_source=qr",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_82_2x_80_3a5b148ed0.jpg"
+ },
+ {
+  "slug": "nuova-simonelli",
+  "name": "Nuova Simonelli (Toffin Indonesia)",
+  "booth": "A28-A32",
+  "category": "Coffee Equipments",
+  "summary": "Official distributor @nuovasimonelliofficial in Indonesia 🇮🇩",
+  "instagram": "https://www.instagram.com/nuovasimonelli_id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_e0ded1957b.jpg"
+ },
+ {
+  "slug": "kurasu",
+  "name": "Kurasu",
+  "booth": "C107-C108",
+  "category": "Coffee",
+  "summary": "Coffee.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_73_2x_80_8bf6444c74.jpg"
+ },
+ {
+  "slug": "pikul-roastery",
+  "name": "pikul roastery",
+  "booth": "A36",
+  "category": "Coffee",
+  "summary": "Pikul Coffee Roastery",
+  "instagram": "https://www.instagram.com/pikulcoffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_26fc9ed241.jpg"
+ },
+ {
+  "slug": "bludr",
+  "name": "bludr",
+  "booth": "F16",
+  "category": "Food and Beverages",
+  "summary": "Bludr is our flagship classic bread, crafted in our own secret family recipe in a kitchen where tradition meets passion. With golden crust and soft, airy crumb, it’s more than just food-it’s a piece of our heritage.",
+  "instagram": "https://www.instagram.com/eatbludr.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_16_2x_80_copy_53e3a6af47.jpg"
+ },
+ {
+  "slug": "kozi-coffee",
+  "name": "kozi coffee",
+  "booth": "B4",
+  "category": "Coffee",
+  "summary": "Great Coffee Delicious Food for #KoziFam",
+  "instagram": "https://www.instagram.com/kozi.coffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_4_2x_80_d79626ddb8.jpg"
+ },
+ {
+  "slug": "fordo-coffee-lab",
+  "name": "Fordo Coffee Lab",
+  "booth": "A55",
+  "category": "Coffee",
+  "summary": "Fordo Coffee Lab Co.",
+  "instagram": "https://www.instagram.com/fordocoffee/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_c998766983.jpg"
+ },
+ {
+  "slug": "sumuzu-yogurt",
+  "name": "SŪMUZU YOGURT",
+  "booth": "F1",
+  "category": "Food and Beverages",
+  "summary": "high fiber frozen yogurt",
+  "instagram": "https://www.instagram.com/sumuzu.yogurt/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_1_2x_80_copy_84354231e3.jpg"
+ },
+ {
+  "slug": "aery",
+  "name": "aery",
+  "booth": "C30",
+  "category": "Coffee",
+  "summary": "coffee",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_23_2x_80_4be46af5f4.jpg"
+ },
+ {
+  "slug": "pinara-coffee-roaster",
+  "name": "Pinara Coffee Roaster",
+  "booth": "A10",
+  "category": "Coffee",
+  "summary": "Pinara Coffee Roaster",
+  "instagram": "https://www.instagram.com/pinaracoffeeroaster/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_d66fcd71cd.jpg"
+ },
+ {
+  "slug": "rona-roastery",
+  "name": "rona roastery",
+  "booth": "C32",
+  "category": "Coffee",
+  "summary": "Roastery",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_24_2x_80_2e096b591d.jpg"
+ },
+ {
+  "slug": "bumi-agro-panen",
+  "name": "Bumi Agro Panen",
+  "booth": "C60",
+  "category": "Coffee",
+  "summary": "Supplier & Retailer Green Bean Nusantara",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_43_2x_80_f907c3981a.jpg"
+ },
+ {
+  "slug": "nama-donut",
+  "name": "Nama Donut",
+  "booth": "Z2",
+  "category": "Dessert",
+  "summary": "NAMA DONUT is a unique and innovative brand that brings the delicate craftsmanship\nof Japanese-inspired pumpkin donuts to Indonesia.",
+  "instagram": "https://www.instagram.com/namadonuts.id/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_2_2x_80_acb2aeadfa.jpg"
+ },
+ {
+  "slug": "masterko",
+  "name": "masterko",
+  "booth": "C125",
+  "category": "Coffee Equipments",
+  "summary": "Masterko Indonesia adalah penyedia solusi peralatan F&B komersial terkemuka yang berfokus pada industri kopi dan minuman. Menghadirkan berbagai mesin espresso berstandar internasional seperti BFC asal Italia serta coffee grinder dan perlengkapan bar profesional, Masterko berkomitmen mendukung para pelaku bisnis kedai kopi, restoran, dan hospitality melalui produk berkualitas tinggi serta layanan purna jual yang andal.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_85_2x_80_2cfdde554b.jpg"
+ },
+ {
+  "slug": "hvala",
+  "name": "hvala",
+  "booth": "A43",
+  "category": "Non-Coffee",
+  "summary": "A cup, a place, a moment to linger",
+  "instagram": "https://www.instagram.com/hvala_idn/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_608ae58cf3.jpg"
+ },
+ {
+  "slug": "loring-smart-roast",
+  "name": "Loring Smart Roast",
+  "booth": "C151-C152",
+  "category": "Coffee Equipments",
+  "summary": "Engineered for a coffee roasting experience like no other, every Loring roaster gives you unmatched quality, unheard-of efficiency, and unparalleled control.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_102_2x_80_copy_49831ab75d.jpg"
+ },
+ {
+  "slug": "yuki-water-treatment",
+  "name": "Yuki Water Treatment",
+  "booth": "C58-C59",
+  "category": "Coffee",
+  "summary": "YUKI Water Treatment is one of the first water treatment companies established in Jakarta. Founded since 1980’s, YUKI Water Treatment has almost 40 years credibility, experience & expertise resolving various water related problems in homes, offices, restaurants, cafe, bakeries, food & beverage processing industries, hotels, laboratories, factories, hospitals, & more. Yuki Water Treatment currently has five showrooms located in Jakarta, Tangerang, and Surabaya, as well as branch offices in Surabaya and Bali.",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_42_2x_80_dbc61de62d.jpg"
+ },
+ {
+  "slug": "istituto-italiano-di-cultura-jakarta",
+  "name": "ISTITUTO ITALIANO DI CULTURA JAKARTA",
+  "booth": "C147",
+  "category": "Non-Coffee",
+  "summary": "ISTITUTO ITALIANO DI CULTURA JAKARTA",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_99_2x_80_6f4c4d7e01.jpg"
+ },
+ {
+  "slug": "pt-mutiara-gemilang-indonesia",
+  "name": "PT MUTIARA GEMILANG INDONESIA",
+  "booth": "C72-C73",
+  "category": "Coffee Equipments",
+  "summary": "PT MUTIARA GEMILANG INDONESIA",
+  "instagram": null,
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_52_2x_80_73f29e7e32.jpg"
+ },
+ {
+  "slug": "buntari-ceramics",
+  "name": "Buntari Ceramics",
+  "booth": "A27",
+  "category": "Coffee Equipments",
+  "summary": "We craft artisan handmade ceramics\nthat adds value to every serving.",
+  "instagram": "https://www.instagram.com/buntariceramics/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_cb0333886a.jpg"
+ },
+ {
+  "slug": "niko-neko-matcha-indonesia",
+  "name": "Niko Neko Matcha Indonesia",
+  "booth": "C117-C118",
+  "category": "TEA",
+  "summary": "\"Niko Neko Matcha Indonesia is an official distributor of Niko Neko Matcha that is founded in Malaysia. \nWe are a contemporary artisan matcha brand, dedicated to redefining the way Japanese tea is experienced through quality, innovation, and modern aesthetics.\n\nBridging traditional Japanese tea craftsmanship with contemporary lifestyles, Niko Neko offers a curated selection of premium matcha and specialty Japanese teas, sourced from renowned tea-growing regions across Japan.\n\nBeyond traditional tea preparations, the brand explores the versatility of matcha through innovative beverages, desserts, creative collaborations, and immersive concept stores.\n\"",
+  "instagram": "https://www.instagram.com/nikonekomatcha.idn/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Artboard_81_2x_80_61f2cca8e5.jpg"
+ },
+ {
+  "slug": "tan-and-black",
+  "name": "Tan & Black",
+  "booth": "A22",
+  "category": "Coffee Equipments",
+  "summary": "🔥 The Most Complete Coffee Roasting Hub",
+  "instagram": "https://www.instagram.com/tanblack_official/",
+  "website": null,
+  "image": "https://cms.jakartacoffeeweek.com/uploads/Cover_Tenant_A_8f5666eed6.jpg"
+ }
+]

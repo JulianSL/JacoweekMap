@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FAF6EA">
+  <meta name="description" content="Find exhibitor booths at Jakarta Coffee Week 2026 (ICE BSD Hall 9–10) and plan your visit. Unofficial guide.">
+  <title>JCW Booth Finder</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Booth Finder">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Map tab -->
+    <section id="map-screen" class="screen" aria-label="Floor plan">
+      <div id="map-viewport">
+        <svg id="map-svg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Floor plan of ICE BSD Hall 9–10. Tap a booth to see its exhibitor.">
+          <g id="world">
+            <g id="plan"></g>
+            <g id="markers"></g>
+            <g id="pin" class="pin" hidden>
+              <g class="pin-inner">
+                <path d="M0 0C-1.6-3.4-10-11.2-10-18.6c0-5.6 4.5-10 10-10s10 4.4 10 10C10-11.2 1.6-3.4 0 0z"/>
+                <circle cx="0" cy="-18.4" r="3.9"/>
+              </g>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <header class="map-header">
+        <div class="map-header-titles">
+          <p class="t-label c-accent">Jakarta Coffee Week</p>
+          <p class="t-caption c-secondary">ICE BSD · Hall 9–10 · 4–6 Dec 2026</p>
+        </div>
+        <button class="icon-btn ghost" id="legend-toggle" aria-label="Show or hide the zone legend" aria-pressed="true"></button>
+      </header>
+
+      <div class="legend" id="legend" aria-label="Zone legend">
+        <span><i class="sw z-A"></i>A</span><span><i class="sw z-B"></i>B</span><span><i class="sw z-C"></i>C</span>
+        <span><i class="sw z-F"></i>F · Food</span><span><i class="sw z-Z"></i>Z</span><span><i class="sw z-Sponsor"></i>Sponsor · O</span>
+      </div>
+      <div class="visit-key" id="visit-key" hidden></div>
+
+      <div class="map-controls" id="map-controls">
+        <button id="zoom-in" aria-label="Zoom in"></button>
+        <span class="divider"></span>
+        <button id="zoom-out" aria-label="Zoom out"></button>
+        <span class="divider"></span>
+        <button id="zoom-fit" aria-label="Show the whole hall"></button>
+      </div>
+
+      <div class="sheet" id="sheet" data-mode="peek">
+        <div class="sheet-grab" id="sheet-grab"><span class="grabber"></span></div>
+        <div class="sheet-body" id="sheet-body"></div>
+      </div>
+    </section>
+
+    <!-- Visit List tab -->
+    <section id="list-screen" class="screen" aria-label="Visit List" hidden>
+      <div class="list-top">
+        <h1 class="t-display">Visit List</h1>
+      </div>
+      <div class="list-scroll" id="visit-list"></div>
+    </section>
+
+    <!-- Exhibitor detail (pushed view) -->
+    <section id="detail" class="detail" aria-label="Exhibitor detail" hidden></section>
+
+    <nav class="tabbar" aria-label="Main">
+      <button class="tab" data-tab="map" aria-current="page"><span class="tab-icon" id="tab-icon-map"></span><span class="t-tab">Map</span></button>
+      <button class="tab" data-tab="list"><span class="tab-icon" id="tab-icon-list"><span class="tab-badge" id="tab-badge" hidden>0</span></span><span class="t-tab">Visit List</span></button>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/floorplan.js"></script>
+  <script src="js/exhibitors.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

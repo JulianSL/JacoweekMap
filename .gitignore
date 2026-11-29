@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# local code-search tool cache (graft)
+/graft/
+.ignore
