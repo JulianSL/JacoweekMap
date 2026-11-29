@@ -142,12 +142,13 @@
     booths.forEach(function (b) {
       var fs = Math.min(8, (b.w - 2) / (b.label.length * 0.62), b.h * 0.55).toFixed(1);
       var tr = b.rot ? ' transform="rotate(' + (-b.rot) + ' ' + b.cx + ' ' + b.cy + ')"' : '';
-      var bx = (b.x + b.w - 1.5).toFixed(2), by = (b.y + 1.5).toFixed(2);
+      // Badge: 20-unit circle centred 8 units in from the right edge, on the top edge (sits above the code label)
+      var badgeT = ' transform="translate(' + (b.x + b.w - 8).toFixed(2) + ' ' + b.y.toFixed(2) + ') scale(2.5)"';
       o.push('<g class="booth z-' + b.zone + '" data-code="' + b.code + '"' + tr + '>' +
         '<rect x="' + b.x + '" y="' + b.y + '" width="' + b.w + '" height="' + b.h + '" rx="1"/>' +
         '<text x="' + b.cx + '" y="' + b.cy + '" font-size="' + fs + '">' + esc(b.label) + '</text>' +
-        '<g class="badge badge-saved" transform="translate(' + bx + ' ' + by + ')"><circle r="4"/><path d="' + MARK + '"/></g>' +
-        '<g class="badge badge-visited" transform="translate(' + bx + ' ' + by + ')"><circle r="4"/><path d="' + CHECK + '"/></g>' +
+        '<g class="badge badge-saved"' + badgeT + '><circle r="4"/><path d="' + MARK + '"/></g>' +
+        '<g class="badge badge-visited"' + badgeT + '><circle r="4"/><path d="' + CHECK + '"/></g>' +
         '</g>');
     });
     return o.join('');

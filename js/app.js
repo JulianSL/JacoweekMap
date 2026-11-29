@@ -252,6 +252,8 @@
       cl.toggle('visited', !!vs[c]);
       cl.toggle('dimmed', !!match && !match[c] && !hl[c]);
     });
+    // Draw marked booths last so neighbouring booths never cover their badge or outline
+    Object.keys(sv).concat(Object.keys(vs), Object.keys(hl)).forEach(function (c) { if (boothEls[c]) plan.appendChild(boothEls[c]); });
     // Pin above the selected booth
     var sel = state.selected && BOOTH[state.selected.code];
     if (sel) pin.setAttribute('transform', 'translate(' + sel.cx + ' ' + (sel.cy - sel.h / 2) + ')');
