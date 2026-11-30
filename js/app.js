@@ -64,7 +64,11 @@
     });
     return best;
   }
-  function locationText(code) { var l = nearestLandmark(code); return areaOf(code) + (l ? ', near ' + l.name : ''); }
+  function locationText(code) {
+    if (!BOOTH[code]) return 'Not shown on the floor plan';
+    var l = nearestLandmark(code); return areaOf(code) + (l ? ', near ' + l.name : '');
+  }
+  function onMap(e) { return e.codes.some(function (c) { return BOOTH[c]; }); }
 
   // ---------- State ----------
   var LS_KEY = 'jcw-booth-finder.v1';
@@ -311,7 +315,7 @@
   function avatarHTML(e, lg) { return '<span class="avatar z-' + e.zone + (lg ? ' lg' : '') + '" aria-hidden="true">' + esc(e.initials) + '</span>'; }
   function pillHTML(label, zone) { return '<span class="pill z-' + zone + '">' + esc(label) + '</span>'; }
   function exRowHTML(e, act) {
-    return '<button class="ex-row" data-act="' + (act || 'locate') + '" data-slug="' + e.slug + '">' + avatarHTML(e) +
+    return '<button class="ex-row" data-act="' + (act || (onMap(e) ? 'locate' : 'detail')) + '" data-slug="' + e.slug + '">' + avatarHTML(e) +
       '<span class="txt"><span class="t-title truncate">' + esc(e.name) + '</span><span class="t-caption c-secondary">' + esc(e.category) + '</span></span>' +
       pillHTML(e.booth, e.zone) + (inList(e.slug) ? '<span class="saved-ic" aria-label="In your Visit List">' + icon('bookmarkCheck', 20) + '</span>' : '') + '</button>';
   }
@@ -424,7 +428,7 @@
     setSheet('card'); applyBoothStates();
     var codes = highlightCodes(), bb = boundsOf(codes);
     var s = clamp(Math.max(view.s, 0.95), minS, 1.6);
-    requestAnimationFrame(function () { animateTo(targetFor(bb.x + bb.w / 2, bb.y + bb.h / 2, s)); });
+    if (bb) requestAnimationFrame(function () { animateTo(targetFor(bb.x + bb.w / 2, bb.y + bb.h / 2, s)); });
   }
   function clearSelection() { state.selected = null; setSheet('peek'); applyBoothStates(); }
 
@@ -564,7 +568,7 @@
   }
   function refreshDetailActions() {
     var e = bySlug[state.detail], box = $('#detail-actions'); if (!e || !box) return;
-    box.innerHTML = addBtnHTML(e) + '<button class="btn btn-secondary" data-act="show-on-map" data-slug="' + e.slug + '">' + icon('mapPin', 20) + 'Map</button>';
+    box.innerHTML = addBtnHTML(e) + (onMap(e) ? '<button class="btn btn-secondary" data-act="show-on-map" data-slug="' + e.slug + '">' + icon('mapPin', 20) + 'Map</button>' : '');
   }
   // ---------- Wishlist (things to buy from one exhibitor) ----------
   function renderWish() {
@@ -671,7 +675,7 @@
       case 'close-card': clearSelection(); break;
       case 'detail': if (ex) openDetail(slug); break;
       case 'toggle-list': if (ex) { if (inList(slug)) removeFromList(slug); else addToList(slug); } break;
-      case 'show-on-map': if (ex) { closeDetail(); switchTab('map'); selectBooth(ex.codes[0], ex.slug); } break;
+      case 'show-on-map': if (ex && onMap(ex)) { closeDetail(); switchTab('map'); selectBooth(ex.codes[0], ex.slug); } break;
       case 'back': closeDetail(); break;
       case 'go-map': switchTab('map'); break;
       case 'toggle-visited': toggleVisited(slug); break;

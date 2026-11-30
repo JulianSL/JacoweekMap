@@ -67,10 +67,7 @@
     add(z[0], 'Z', z[1] - 29, z[2] - 29, 58, 58, +rot.toFixed(1));
   });
   add('A58', 'A', 2326, 4324, 72, 72);
-  add('Sponsor 12', 'Sponsor', 2443, 4329, 72, 72, -8, 'S12');
-  add('O1', 'O', 2592, 4370, 200, 110, -15);
-  add('O2', 'O', 3027, 4471, 201, 102);
-  add('Sponsor 13', 'Sponsor', 4185, 3100, 80, 56, 0, 'S13');
+  // Sponsor 12, Sponsor 13, O1 and O2 are intentionally not drawn: their exhibitors are listed but have no spot on the plan.
 
   // ---------- Pasar Kopi stalls (no exhibitor link) ----------
   var stalls = [];
@@ -81,7 +78,7 @@
 
   // ---------- Landmarks ----------
   var features = [
-    ['Main Stage', 'MAIN STAGE', 'dark', 1950, 2470, 640, 460, true],
+    ['Main Stage', 'MAIN STAGE', 'dark', 1975, 2475, 590, 350, true],   // trimmed so it clears the widened columns
     ['Nordic Roasting Challenge', 'NORDIC ROASTING CHALLENGE', 'green', 780, 1374, 364, 168, true],
     ['Iron Tongue', 'IRON TONGUE', 'navy', 3591, 1347, 281, 164, true],
     ['Pasar Kopi', 'PASAR KOPI · SAKA DALA', 'green', 3117, 1473, 238, 117, true],
