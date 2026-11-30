@@ -127,6 +127,10 @@ p, h1, h2, h3 { margin: 0; }
 .booth.dimmed text { fill: var(--jcw-color-text-secondary); }
 .booth.selected rect { fill: var(--jcw-color-bg-inverse); fill-opacity: 1; stroke: var(--jcw-color-bg-accent); stroke-width: 2.4; }
 .booth.selected text { fill: #fff; }
+/* Booth labels by zoom: codes by default, exhibitor names at detail zoom (svg.names), none in the overview */
+.booth .lbl-name { display: none; }
+.names .booth.has-name .lbl-name { display: inline; }
+.names .booth.has-name .lbl-code { display: none; }
 .overview .booth text, .overview .fp-stall text { display: none; }
 .overview .badge { display: none !important; }
 .pin, #markers { pointer-events: none; }

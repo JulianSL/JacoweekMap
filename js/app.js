@@ -35,8 +35,15 @@
     e.codes.forEach(function (c) { (byCode[c] = byCode[c] || []).push(e); });
   });
   EX.sort(cmpName);
+  // Map cells: each multi-booth exhibitor is drawn as one cell; BOOTH maps every code to its cell
+  var CELLS = FP.cells(EX.filter(function (e) { return e.codes.length > 1; }).map(function (e) { return { codes: e.codes, label: e.booth }; }));
   var BOOTH = {};
-  FP.booths.forEach(function (b) { BOOTH[b.code] = b; });
+  CELLS.forEach(function (c) {
+    var names = [];
+    c.codes.forEach(function (code) { (byCode[code] || []).forEach(function (e) { if (names.indexOf(e.name) < 0) names.push(e.name); }); });
+    c.name = names.length <= 2 ? names.join(' + ') : names[0] + ' +' + (names.length - 1);
+    c.codes.forEach(function (code) { BOOTH[code] = c; });
+  });
   var LANDMARKS = FP.features.filter(function (f) { return f.landmark; });
 
   function zoneOf(code) { return /^Sponsor/.test(code) ? 'Sponsor' : code.charAt(0); }
@@ -101,14 +108,18 @@
   $('#tab-icon-map').insertAdjacentHTML('afterbegin', icon('map'));
   $('#tab-icon-list').insertAdjacentHTML('afterbegin', icon('visitList'));
 
-  var PLAN_SVG = FP.render();
+  var PLAN_SVG = FP.render(CELLS);
   plan.innerHTML = PLAN_SVG;
-  var boothEls = {};
-  plan.querySelectorAll('.booth').forEach(function (el) { boothEls[el.dataset.code] = el; });
+  var boothEls = {}, cellEls = [];   // boothEls: every code → its cell element (merged cells share one)
+  plan.querySelectorAll('.booth').forEach(function (el) {
+    cellEls.push(el);
+    el.dataset.codes.split('|').forEach(function (c) { boothEls[c] = el; });
+  });
 
   // ---------- Map view (pan / zoom) ----------
-  var view = { s: 1, x: 0, y: 0 }, minS = 0.3, maxS = 3.2, OVERVIEW = 0.6;
-  var raf = 0, anim = null, lastOverview = null;
+  // Zoom bands: < OVERVIEW → visit markers only; < NAMES → booth codes; ≥ NAMES → exhibitor names
+  var view = { s: 1, x: 0, y: 0 }, minS = 0.3, maxS = 3.2, OVERVIEW = 0.6, NAMES = 0.85;
+  var raf = 0, anim = null, lastOverview = null, lastNames = null;
   function vpRect() { return svg.getBoundingClientRect(); }
   function visibleBox() {
     var r = vpRect(), top = header.getBoundingClientRect().bottom - r.top;
@@ -128,6 +139,8 @@
     svg.style.setProperty('--inv', (1 / view.s).toFixed(4));
     var ov = view.s < OVERVIEW;
     if (ov !== lastOverview) { lastOverview = ov; svg.classList.toggle('overview', ov); updateOverlays(); }
+    var nm = view.s >= NAMES;
+    if (nm !== lastNames) { lastNames = nm; svg.classList.toggle('names', nm); }
   }
   function schedule() { if (!raf) raf = requestAnimationFrame(applyView); }
   function stopAnim() { if (anim) { cancelAnimationFrame(anim.id); anim = null; } }
@@ -221,7 +234,7 @@
     var el = document.elementFromPoint(cx, cy), b = el && el.closest ? el.closest('.booth') : null;
     if (b && plan.contains(b)) return b.dataset.code;
     var r = vpRect(), mx = (cx - r.left - view.x) / view.s, my = (cy - r.top - view.y) / view.s, tol = 14 / view.s, best = null, bd = Infinity;
-    FP.booths.forEach(function (bt) {
+    CELLS.forEach(function (bt) {
       var dx = Math.max(bt.x - mx, 0, mx - (bt.x + bt.w)), dy = Math.max(bt.y - my, 0, my - (bt.y + bt.h)), d = Math.hypot(dx, dy);
       if (d < bd) { bd = d; best = bt.code; }
     });
@@ -245,12 +258,13 @@
     highlightCodes().forEach(function (c) { hl[c] = 1; });
     visitItems().forEach(function (e) { e.codes.forEach(function (c) { if (isVisited(e.slug)) vs[c] = 1; else sv[c] = 1; }); });
     if (state.highlight) { match = {}; results().forEach(function (e) { e.codes.forEach(function (c) { match[c] = 1; }); }); }
-    Object.keys(boothEls).forEach(function (c) {
-      var cl = boothEls[c].classList;
-      cl.toggle('selected', !!hl[c]);
-      cl.toggle('saved', !!sv[c] && !vs[c]);
-      cl.toggle('visited', !!vs[c]);
-      cl.toggle('dimmed', !!match && !match[c] && !hl[c]);
+    cellEls.forEach(function (el) {
+      var codes = el.dataset.codes.split('|'), any = function (m) { return !!m && codes.some(function (c) { return m[c]; }); };
+      var isHl = any(hl), isVs = any(vs), cl = el.classList;
+      cl.toggle('selected', isHl);
+      cl.toggle('saved', any(sv) && !isVs);
+      cl.toggle('visited', isVs);
+      cl.toggle('dimmed', !!match && !any(match) && !isHl);
     });
     // Draw marked booths last so neighbouring booths never cover their badge or outline
     Object.keys(sv).concat(Object.keys(vs), Object.keys(hl)).forEach(function (c) { if (boothEls[c]) plan.appendChild(boothEls[c]); });

@@ -100,7 +100,25 @@
     ['Seating Area', 'SEATING AREA', 'outline', 4075, 2420, 240, 1300, true]
   ].map(function (f) { return { name: f[0], label: f[1], tone: f[2], x: mx(f[3]), y: my(f[4]), w: ms(f[5]), h: ms(f[6]), landmark: f[7] }; });
 
-  var outdoorPts = [[3936, 2300], [4318, 2151], [4364, 2274], [4410, 2500], [4440, 2784], [4418, 3091], [4392, 3262], [4345, 3600], [4320, 3700], [4260, 4000], [4160, 4270], [4000, 4370], [3650, 4445], [3450, 4505], [3250, 4585], [3050, 4590], [2850, 4535], [2550, 4420], [2300, 4415], [2000, 4470], [1700, 4570], [1400, 4600], [1000, 4560], [705, 4470], [705, 3952], [3936, 3952]];
+  // ---------- Wider main-hall columns ----------
+  // The two-column C blocks (and the B booths / displays capping them) are widened ~35% around each
+  // block's centre so exhibitor names fit; aisles shrink from ~41 to ~20 units. Matches Figma "Floor Plan".
+  var WIDEN = 140 / 104;
+  var BANDS = [1018, 1364, 1710, 2054, 2400, 2746, 3094, 3440].map(function (L) { return mx(L + 105); });
+  var WIDEN_SPONSORS = { 'Sponsor 6': 1, 'Sponsor 3': 1 };
+  var WIDEN_FEATURES = { 'Sudi Jaya display': 1, 'Roemah Koffie display': 1, 'Jacoweek Merch': 1, 'Sponsor wall': 1 };
+  function widen(o, always) {
+    if (o.y < my(1600) || (!always && o.y >= my(2500) && o.y < my(2730))) return; // skip top row & middle band
+    var mid = o.x + o.w / 2, cx = null;
+    BANDS.forEach(function (c) { if (Math.abs(mid - c) < ms(110)) cx = c; });
+    if (cx === null) return;
+    o.x = +(cx + (o.x - cx) * WIDEN).toFixed(2); o.w = +(o.w * WIDEN).toFixed(2);
+    if (o.cx !== undefined) o.cx = +(o.x + o.w / 2).toFixed(2);
+  }
+  booths.forEach(function (b) { if (b.zone === 'C' || b.zone === 'B') widen(b); else if (WIDEN_SPONSORS[b.code]) widen(b, true); });
+  features.forEach(function (f) { if (WIDEN_FEATURES[f.name]) widen(f); });
+
+  var outdoorPts =[[3936, 2300], [4318, 2151], [4364, 2274], [4410, 2500], [4440, 2784], [4418, 3091], [4392, 3262], [4345, 3600], [4320, 3700], [4260, 4000], [4160, 4270], [4000, 4370], [3650, 4445], [3450, 4505], [3250, 4585], [3050, 4590], [2850, 4535], [2550, 4420], [2300, 4415], [2000, 4470], [1700, 4570], [1400, 4600], [1000, 4560], [705, 4470], [705, 3952], [3936, 3952]];
   var outdoorD = 'M' + outdoorPts.map(function (p) { return mx(p[0]) + ' ' + my(p[1]); }).join(' L') + ' Z';
   var hall = { x: mx(705), y: my(1293), w: ms(3231), h: ms(2659) };
   var walls = [[705, 1290, 3231, 12], [703, 1290, 12, 2662], [3926, 1290, 12, 1010], [705, 3952, 625, 164], [1734, 3952, 1197, 164]]
@@ -123,7 +141,51 @@
   }
   var CHECK = 'M-2.1 0.1 L-0.6 1.6 L2.2 -1.4';
   var MARK = 'M-1.6 -2.2 h3.2 v4.4 l-1.6 -1 l-1.6 1 z';
-  function render() {
+  // ---------- Cells: booths, with each multi-booth exhibitor merged into one ----------
+  // groups: [{ codes: [...], label: 'C94–C95' }]. A group merges only when its booths are unrotated and
+  // exactly tile their bounding box; otherwise each booth stays its own cell.
+  var byCodeBooth = {};
+  booths.forEach(function (b) { byCodeBooth[b.code] = b; });
+  function cells(groups) {
+    var used = {}, out = [];
+    (groups || []).forEach(function (g) {
+      var bs = g.codes.map(function (c) { return byCodeBooth[c]; });
+      if (bs.length < 2 || bs.some(function (b) { return !b || b.rot || used[b.code]; })) return;
+      var x0 = Math.min.apply(null, bs.map(function (b) { return b.x; })), y0 = Math.min.apply(null, bs.map(function (b) { return b.y; }));
+      var x1 = Math.max.apply(null, bs.map(function (b) { return b.x + b.w; })), y1 = Math.max.apply(null, bs.map(function (b) { return b.y + b.h; }));
+      var area = bs.reduce(function (s, b) { return s + b.w * b.h; }, 0);
+      if (Math.abs(area - (x1 - x0) * (y1 - y0)) > 4) return;        // not one solid rectangle
+      bs.forEach(function (b) { used[b.code] = 1; });
+      out.push(cell(g.codes, bs[0].zone, x0, y0, x1 - x0, y1 - y0, 0, g.label));
+    });
+    booths.forEach(function (b) { if (!used[b.code]) out.push(cell([b.code], b.zone, b.x, b.y, b.w, b.h, b.rot, b.label)); });
+    return out;
+  }
+  function cell(codes, zone, x, y, w, h, rot, label) {
+    return { code: codes[0], codes: codes, zone: zone, x: +x.toFixed(2), y: +y.toFixed(2), w: +w.toFixed(2), h: +h.toFixed(2), rot: rot,
+      label: label, cx: +(x + w / 2).toFixed(2), cy: +(y + h / 2).toFixed(2), name: '' };
+  }
+
+  // Exhibitor name inside a cell: uppercase, sized so the longest word fits one line, at most 3 lines.
+  var NAME_MIN_W = 28, CHAR_W = 0.72;
+  function nameLines(name, w, h) {
+    var words = name.toUpperCase().split(/\s+/).filter(Boolean);
+    var longest = Math.max.apply(null, words.map(function (x) { return x.length; }));
+    var fs = Math.max(4.5, Math.min(w >= 40 ? 6.5 : 5.5, (w - 3) / (longest * CHAR_W)));
+    var maxChars = Math.max(1, Math.floor((w - 2) / (fs * CHAR_W))), lines = [], cur = '';
+    words.forEach(function (x) { var t = cur ? cur + ' ' + x : x; if (t.length > maxChars && cur) { lines.push(cur); cur = x; } else cur = t; });
+    if (cur) lines.push(cur);
+    var maxLines = Math.max(1, Math.min(3, Math.floor((h - 2) / (fs * 1.15))));
+    if (lines.length > maxLines) {
+      lines = lines.slice(0, maxLines);
+      var last = lines[maxLines - 1];
+      lines[maxLines - 1] = (last.length + 1 > maxChars ? last.slice(0, maxChars - 1) : last).replace(/\s+$/, '') + '…';
+    }
+    return { fs: +fs.toFixed(2), lines: lines };
+  }
+
+  function render(cellList) {
+    cellList = cellList || cells();
     var o = [];
     o.push('<path class="fp-outdoor" d="' + outdoorD + '"/>');
     o.push('<rect class="fp-hall" x="' + hall.x + '" y="' + hall.y + '" width="' + hall.w + '" height="' + hall.h + '"/>');
@@ -139,14 +201,16 @@
       o.push('<g class="fp-stall"><rect x="' + s.x + '" y="' + s.y + '" width="' + s.w + '" height="' + s.h + '" rx="1"/>' +
         '<text x="' + (s.x + s.w / 2).toFixed(2) + '" y="' + (s.y + s.h / 2).toFixed(2) + '" font-size="' + Math.min(7.5, (s.w - 2) / 1.9, s.h * 0.6).toFixed(1) + '">' + s.code + '</text></g>');
     });
-    booths.forEach(function (b) {
+    cellList.forEach(function (b) {
       var fs = Math.min(8, (b.w - 2) / (b.label.length * 0.62), b.h * 0.55).toFixed(1);
       var tr = b.rot ? ' transform="rotate(' + (-b.rot) + ' ' + b.cx + ' ' + b.cy + ')"' : '';
       // Badge: 20-unit circle centred 8 units in from the right edge, on the top edge (sits above the code label)
       var badgeT = ' transform="translate(' + (b.x + b.w - 8).toFixed(2) + ' ' + b.y.toFixed(2) + ') scale(2.5)"';
-      o.push('<g class="booth z-' + b.zone + '" data-code="' + b.code + '"' + tr + '>' +
+      var named = b.name && b.w >= NAME_MIN_W, nl = named ? nameLines(b.name, b.w, b.h) : null;
+      o.push('<g class="booth z-' + b.zone + (named ? ' has-name' : '') + '" data-code="' + b.code + '" data-codes="' + b.codes.join('|') + '"' + tr + '>' +
         '<rect x="' + b.x + '" y="' + b.y + '" width="' + b.w + '" height="' + b.h + '" rx="1"/>' +
-        '<text x="' + b.cx + '" y="' + b.cy + '" font-size="' + fs + '">' + esc(b.label) + '</text>' +
+        '<text class="lbl-code" x="' + b.cx + '" y="' + b.cy + '" font-size="' + fs + '">' + esc(b.label) + '</text>' +
+        (named ? textBlock(b.cx, b.cy, nl.lines, nl.fs, 'lbl-name') : '') +
         '<g class="badge badge-saved"' + badgeT + '><circle r="4"/><path d="' + MARK + '"/></g>' +
         '<g class="badge badge-visited"' + badgeT + '><circle r="4"/><path d="' + CHECK + '"/></g>' +
         '</g>');
@@ -156,6 +220,6 @@
 
   window.JCW_FLOORPLAN = {
     width: W, height: H, hall: hall, booths: booths, stalls: stalls, features: features,
-    render: render
+    cells: cells, render: render
   };
 })();
