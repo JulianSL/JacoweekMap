@@ -37,12 +37,15 @@
           <p class="t-label c-accent">Jakarta Coffee Week</p>
           <p class="t-caption c-secondary">ICE BSD · Hall 9–10 · 4–6 Dec 2026</p>
         </div>
-        <button class="icon-btn ghost" id="legend-toggle" aria-label="Show or hide the zone legend" aria-pressed="true"></button>
       </header>
 
-      <div class="legend" id="legend" aria-label="Zone legend">
-        <span><i class="sw z-A"></i>A</span><span><i class="sw z-B"></i>B</span><span><i class="sw z-C"></i>C</span>
-        <span><i class="sw z-F"></i>F · Food</span><span><i class="sw z-Z"></i>Z</span><span><i class="sw z-Sponsor"></i>Sponsor</span>
+      <!-- Zone legend: folds like an accordion; the toggle at its left end opens and closes the zone list -->
+      <div class="legend" id="legend">
+        <button class="legend-toggle" id="legend-toggle" aria-label="Zone legend" aria-expanded="true" aria-controls="legend-zones"></button>
+        <div class="legend-zones" id="legend-zones">
+          <span><i class="sw z-A"></i>A</span><span><i class="sw z-B"></i>B</span><span><i class="sw z-C"></i>C</span>
+          <span><i class="sw z-F"></i>F · Food</span><span><i class="sw z-Z"></i>Z</span><span><i class="sw z-Sponsor"></i>Sponsor</span>
+        </div>
       </div>
       <div class="visit-key" id="visit-key" hidden></div>
 

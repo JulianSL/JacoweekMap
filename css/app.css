@@ -147,7 +147,7 @@ p, h1, h2, h3 { margin: 0; }
 
 .map-header {
   position: absolute; top: 0; left: 0; right: 0; z-index: 5; display: flex; align-items: center; gap: 8px;
-  padding: var(--safe-top) 8px 0 16px; height: var(--header-h);
+  padding: var(--safe-top) 16px 0 16px; height: var(--header-h);
   background: var(--jcw-color-bg-cream); border-bottom: 1px solid var(--jcw-color-border-default);
 }
 .map-header-titles { flex: 1; min-width: 0; display: grid; gap: 2px; }
@@ -157,6 +157,21 @@ p, h1, h2, h3 { margin: 0; }
   font-size: 11px; line-height: 14px; font-weight: 700; max-width: calc(100% - 32px); pointer-events: none;
 }
 .legend span, .visit-key span { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+/* Folding legend: toggle on the left, zone list unfolds to its right */
+.legend { flex-wrap: nowrap; gap: 0; padding: 4px; transition: padding .25s var(--ease); }
+.legend:not(.closed) { padding-right: 12px; }
+.legend-toggle {
+  position: relative; flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; pointer-events: auto;
+  color: var(--jcw-color-text-primary); transition: background .2s, color .2s;
+}
+.legend-toggle::after { content: ""; position: absolute; inset: -8px; } /* 44px tap target */
+.legend:not(.closed) .legend-toggle { background: var(--jcw-color-bg-accent-subtle); color: var(--jcw-color-text-accent); }
+.legend-zones {
+  display: flex; flex-wrap: nowrap; align-items: center; gap: 12px; overflow: hidden; margin-left: 10px;
+  max-width: 300px; opacity: 1; transition: max-width .3s var(--ease), opacity .2s, margin-left .3s var(--ease);
+}
+.legend.closed .legend-zones { max-width: 0; margin-left: 0; opacity: 0; }
+@media (max-width: 360px) { .legend-zones { gap: 8px; margin-left: 8px; } .legend { font-size: 10px; } }
 .sw { display: inline-block; width: 10px; height: 10px; border-radius: 2px; background: var(--zone); }
 .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
 .dot.todo { background: var(--jcw-color-bg-accent); } .dot.done { background: var(--jcw-color-bg-success); }

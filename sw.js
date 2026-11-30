@@ -1,6 +1,6 @@
 /* Offline cache: the whole app is a handful of static files, so cache them all on install
    and serve cache-first, refreshing in the background. Bump VERSION after changing files. */
-var VERSION = 'jcw-booth-finder-v5';
+var VERSION = 'jcw-booth-finder-v6';
 var ASSETS = [
   './', './index.html', './css/app.css',
   './js/icons.js', './js/floorplan.js', './js/exhibitors.js', './js/app.js',

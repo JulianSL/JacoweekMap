@@ -107,7 +107,7 @@
   var backdrop = document.createElement('div'); backdrop.className = 'sheet-backdrop'; backdrop.dataset.act = 'backdrop';
   $('#map-screen').insertBefore(backdrop, sheet);
 
-  $('#legend-toggle').innerHTML = icon('layers', 22);
+  $('#legend-toggle').innerHTML = icon('layers', 16);
   $('#zoom-in').innerHTML = icon('plus', 20); $('#zoom-out').innerHTML = icon('minus', 20); $('#zoom-fit').innerHTML = icon('expand', 18);
   $('#tab-icon-map').insertAdjacentHTML('afterbegin', icon('map'));
   $('#tab-icon-list').insertAdjacentHTML('afterbegin', icon('visitList'));
@@ -290,8 +290,9 @@
     var showKey = ov && c.total > 0;
     visitKey.hidden = !showKey;
     if (showKey) visitKey.innerHTML = '<span><i class="dot todo"></i>' + c.todo + ' to visit</span><span><i class="dot done"></i>' + c.done + ' visited</span>';
-    legend.hidden = showKey || !state.legend;
-    $('#legend-toggle').setAttribute('aria-pressed', String(state.legend));
+    legend.hidden = showKey;                       // the overview shows the Visit List key instead
+    legend.classList.toggle('closed', !state.legend);
+    $('#legend-toggle').setAttribute('aria-expanded', String(state.legend));
   }
 
   // ---------- Search ----------
