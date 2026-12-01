@@ -21,9 +21,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -44,6 +44,12 @@ jobs:
       - name: Bump the offline-cache data version
         if: steps.diff.outputs.changed == 'true'
         run: sed -i "s/^var DATA_VERSION = '[^']*'/var DATA_VERSION = '$(date -u +%Y-%m-%d-%H%M)'/" sw.js
+
+      - uses: actions/setup-node@v7
+        if: steps.diff.outputs.changed == 'true'
+        with:
+          node-version: 24
+          cache: npm
 
       - name: Smoke test the refreshed app
         if: steps.diff.outputs.changed == 'true'
