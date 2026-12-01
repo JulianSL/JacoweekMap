@@ -70,6 +70,27 @@ test('legend folds and unfolds', async ({ page }) => {
   await expect(toggle).toHaveAttribute('aria-expanded', String(open));
 });
 
+test('saved entries for exhibitors missing from the data are kept, not deleted', async ({ page }) => {
+  // A visitor saved an exhibitor whose ID later disappeared from the refreshed data
+  await page.evaluate(() => localStorage.setItem('jcw-booth-finder.v1', JSON.stringify({
+    visit: { 'gone-exhibitor': { t: 1, v: true } },
+    wish: { 'gone-exhibitor': [{ id: 'x1', text: 'Beans I wanted', done: false }] },
+  })));
+  await page.reload();
+  // It is hidden from the Visit List...
+  await page.locator('.tab[data-tab=list]').click();
+  await expect(page.locator('.visit-row')).toHaveCount(0);
+  // ...and still saved after the app writes new data
+  await page.locator('.tab[data-tab=map]').click();
+  await tapBooth(page, 'C89');
+  await page.locator('#sheet').getByRole('button', { name: 'Add to Visit List' }).click();
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('jcw-booth-finder.v1')));
+  expect(saved.visit['gone-exhibitor']).toBeTruthy();
+  expect(saved.wish['gone-exhibitor'][0].text).toBe('Beans I wanted');
+  expect(Object.keys(saved.visit)).toHaveLength(2);
+  expect(saved.schema).toBe(1);
+});
+
 test('Visit List: mark visited, wishlist survives a reload', async ({ page }) => {
   await tapBooth(page, 'C89');
   await page.getByRole('button', { name: 'Details' }).click();

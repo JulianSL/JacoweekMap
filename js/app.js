@@ -84,14 +84,26 @@
     highlight: false,      // search results shown on the map
     detail: null
   };
-  Object.keys(state.visit).forEach(function (s) { if (!bySlug[s]) delete state.visit[s]; });
+  // Saved entries for exhibitors missing from the current data are KEPT (just not shown): the daily data
+  // refresh can rename or drop an exhibitor, and the visitor's list/wishlist must survive that.
+  // Only malformed values are cleaned up.
+  Object.keys(state.visit).forEach(function (s) { var v = state.visit[s]; if (!v || typeof v !== 'object') delete state.visit[s]; });
   Object.keys(state.wish).forEach(function (s) {
     var l = state.wish[s];
-    if (!bySlug[s] || !Array.isArray(l)) { delete state.wish[s]; return; }
+    if (!Array.isArray(l)) { delete state.wish[s]; return; }
     state.wish[s] = l.filter(function (it) { return it && typeof it.text === 'string' && it.text; });
     if (!state.wish[s].length) delete state.wish[s];
   });
-  function persist() { try { localStorage.setItem(LS_KEY, JSON.stringify({ visit: state.visit, wish: state.wish, sort: state.sort, legend: state.legend })); } catch (e) { /* storage unavailable */ } }
+  var SCHEMA = 1;   // bump and migrate in load() if the saved shape ever changes
+  var askedToPersist = false;
+  function persist() {
+    try { localStorage.setItem(LS_KEY, JSON.stringify({ schema: SCHEMA, visit: state.visit, wish: state.wish, sort: state.sort, legend: state.legend })); } catch (e) { /* storage unavailable */ }
+    // Once the visitor has saved something, ask the browser not to clear this site's storage under pressure
+    if (!askedToPersist && (Object.keys(state.visit).length || Object.keys(state.wish).length) && navigator.storage && navigator.storage.persist) {
+      askedToPersist = true;
+      navigator.storage.persisted().then(function (yes) { if (!yes) return navigator.storage.persist(); }).catch(function () { /* not supported */ });
+    }
+  }
   function wishOf(slug) { return state.wish[slug] || []; }
   function toBuy(slug) { return wishOf(slug).filter(function (it) { return !it.done; }).length; }
   function inList(slug) { return !!state.visit[slug]; }
@@ -656,12 +668,12 @@
   // ---------- Toast ----------
   var toastTimer = 0;
   function hideToast() { toastEl.classList.remove('show'); clearTimeout(toastTimer); toastTimer = setTimeout(function () { toastEl.hidden = true; }, 260); }
-  function toast(msg, label, action) {
+  function toast(msg, label, action, ms) {
     clearTimeout(toastTimer);
     toastEl.innerHTML = '<span class="ok">' + icon('check', 16) + '</span><span class="msg">' + esc(msg) + '</span>' + (label ? '<button type="button">' + esc(label) + '</button>' : '');
     toastEl.hidden = false; void toastEl.offsetHeight; toastEl.classList.add('show');
     var b = toastEl.querySelector('button'); if (b) b.onclick = function () { hideToast(); action(); };
-    toastTimer = setTimeout(hideToast, 4000);
+    toastTimer = setTimeout(hideToast, ms || 4000);
   }
 
   // ---------- Click actions ----------
@@ -720,6 +732,13 @@
 
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
     window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () { /* offline cache unavailable */ }); });
+    // A newer version took over while this page was open (not on a first visit): offer a refresh.
+    // Saved lists live in localStorage, which a refresh or an update never touches.
+    var hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (!hadController) { hadController = true; return; }
+      toast('New version ready', 'Refresh', function () { location.reload(); }, 15000);
+    });
   }
   window.JCW_APP = { state: state, results: results, selectBooth: selectBooth, openDetail: openDetail }; // for debugging
 })();
