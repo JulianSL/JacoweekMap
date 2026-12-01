@@ -5,3 +5,6 @@ __pycache__/
 # local code-search tool cache (graft)
 /graft/
 .ignore
+node_modules/
+test-results/
+playwright-report/

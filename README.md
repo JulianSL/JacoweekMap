@@ -28,7 +28,34 @@ python tools/build_data.py          # rebuild js/exhibitors.js from data/exhibit
 python tools/build_data.py --fetch  # re-download from jakartacoffeeweek.com first
 ```
 
-After changing any app file, bump `VERSION` in `sw.js` so installed copies pick up the update.
+### Exhibitor pictures
+
+- **Avatars** are each exhibitor's Instagram profile picture, stored as WebP in `avatars/<slug>.webp` (the download script needs `pip install pillow`). Instagram's picture links expire after a few days, so they are downloaded rather than linked. Exhibitors without one show coloured initials.
+- **Banners** on the detail screen are the event site's own exhibitor photos (the `small_` size), linked directly.
+- Instagram links missing from the event data can be filled in `data/instagram-missing.csv` (full link, handle or `@handle`).
+
+```powershell
+python tools/fetch_avatars.py            # download pictures not stored yet (waits a few seconds between profiles)
+python tools/fetch_avatars.py --refresh  # re-download all of them
+python tools/build_data.py               # then rebuild js/exhibitors.js
+```
+
+After changing any app file, bump the `v8` part of `VERSION` in `sw.js` so installed copies pick up the update.
+
+### Automatic refresh
+
+`.github/workflows/refresh-data.yml` runs every morning at 06:00 Jakarta time (and on demand from the **Actions** tab → *Refresh exhibitor data* → *Run workflow*). It re-downloads the exhibitor list, and only when something changed it bumps `DATA_VERSION` in `sw.js`, runs the smoke test, commits and redeploys. Avatars are not refreshed there; run `tools/fetch_avatars.py` locally.
+
+## Smoke test
+
+`tests/smoke.spec.js` opens the app at phone size and walks the main flows: map with names, tapping a booth, details and Visit List, search with avatars, the map category filter, the folding legend, and the wishlist surviving a reload. It fails on any page error or missing file.
+
+```powershell
+npm install   # once
+npm test      # ~10 s; uses the Microsoft Edge installed on Windows
+```
+
+GitHub runs it on every push (`.github/workflows/test.yml`).
 
 ## Deploy
 

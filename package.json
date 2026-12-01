@@ -1,0 +1,11 @@
+{
+  "name": "jcw-booth-finder",
+  "private": true,
+  "description": "Unofficial booth finder for Jakarta Coffee Week 2026. The app itself has no build step; Node is only used for the smoke test.",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.49.1"
+  }
+}

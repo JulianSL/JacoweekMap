@@ -313,7 +313,11 @@
   function filtering() { return !!state.query.trim() || state.category !== 'All'; }
 
   // ---------- Bottom sheet ----------
-  function avatarHTML(e, lg) { return '<span class="avatar z-' + e.zone + (lg ? ' lg' : '') + '" aria-hidden="true">' + esc(e.initials) + '</span>'; }
+  // Instagram picture when stored (avatars/), otherwise initials; a failed image falls back to the initials
+  function avatarHTML(e, lg) {
+    var img = e.avatar ? '<img src="' + esc(e.avatar) + '" alt="" loading="lazy" decoding="async" onerror="this.parentNode.classList.remove(\'photo\');this.remove()">' : '';
+    return '<span class="avatar z-' + e.zone + (lg ? ' lg' : '') + (img ? ' photo' : '') + '" aria-hidden="true"><span class="ini">' + esc(e.initials) + '</span>' + img + '</span>';
+  }
   function pillHTML(label, zone) { return '<span class="pill z-' + zone + '">' + esc(label) + '</span>'; }
   function exRowHTML(e, act) {
     return '<button class="ex-row" data-act="' + (act || (onMap(e) ? 'locate' : 'detail')) + '" data-slug="' + e.slug + '">' + avatarHTML(e) +
@@ -330,13 +334,17 @@
   }
   function peekHTML() {
     var c = counts(), n = state.highlight ? results().length : 0;
-    var summary = state.highlight ? plural(n, 'result') + ' highlighted · others dimmed'
+    var summary = state.highlight ? n + ' highlighted · others dimmed'
       : c.total ? c.total + ' in your Visit List · ' + c.done + ' visited' : EX.length + ' exhibitors · tap a booth or search';
     var q = state.query.trim();
     return '<div class="sheet-pad">' +
       '<div class="search-field' + (state.highlight ? ' filled' : '') + '"><button class="open" data-act="open-search">' + icon('search', 20) +
       '<span class="placeholder' + (state.highlight && q ? '' : ' c-secondary') + '">' + esc(state.highlight && q ? q : state.highlight ? state.category : 'Search exhibitor or booth code') + '</span></button>' +
       (state.highlight ? '<button class="clear-btn" data-act="clear-search" aria-label="Clear search">' + icon('close', 14) + '</button>' : '') + '</div>' +
+      // Category chips filter the map in place: other booths dim, the zoom stays where it is
+      '<div class="chips" role="group" aria-label="Show category on the map">' + CATS.map(function (c) {
+        return '<button class="chip" data-act="map-cat" data-cat="' + esc(c) + '" aria-pressed="' + (state.category === c) + '">' + esc(c) + '</button>';
+      }).join('') + '</div>' +
       '<div class="sheet-row"><span class="t-caption c-secondary">' + esc(summary) + '</span>' +
       '<button class="btn btn-ghost btn-sm" data-act="browse">' + (state.highlight ? 'List results' : 'Browse list') + icon('chevronRight', 18) + '</button></div></div>';
   }
@@ -555,7 +563,8 @@
     var links = '';
     if (e.instagram) links += '<a class="link-row" href="' + esc(e.instagram) + '" target="_blank" rel="noopener">' + icon('instagram', 20) + '<span class="t-body truncate">' + esc(e.igHandle || 'Instagram') + '</span>' + icon('chevronRight', 20, 'c-secondary') + '</a>';
     if (e.website) links += '<a class="link-row" href="' + esc(e.website) + '" target="_blank" rel="noopener">' + icon('globe', 20) + '<span class="t-body truncate">' + esc(e.webLabel || e.website) + '</span>' + icon('chevronRight', 20, 'c-secondary') + '</a>';
-    return '<div class="detail-hero"><div class="nav"><button class="icon-btn surface" data-act="back" aria-label="Back">' + icon('arrowLeft', 22) + '</button></div>' +
+    var banner = e.photo ? '<div class="detail-banner" aria-hidden="true"><img src="' + esc(e.photo) + '" alt="" decoding="async" onerror="this.parentNode.parentNode.classList.remove(\'has-banner\');this.parentNode.remove()"></div>' : '';
+    return '<div class="detail-hero' + (banner ? ' has-banner' : '') + '">' + banner + '<div class="nav"><button class="icon-btn surface" data-act="back" aria-label="Back">' + icon('arrowLeft', 22) + '</button></div>' +
       avatarHTML(e, true) + '<h1 class="t-display">' + esc(e.name) + '</h1><p class="t-label c-accent">' + esc(e.category) + '</p>' +
       '<div class="loc-row">' + pillHTML(e.booth, e.zone) + '<span class="t-caption c-secondary">' + esc(locationText(code)) + '</span></div></div>' +
       '<div class="detail-actions" id="detail-actions"></div>' +
@@ -667,6 +676,10 @@
       case 'cat': state.category = t.dataset.cat; state.highlight = false;
         document.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', String(c.dataset.cat === state.category)); });
         updateResults(); $('#results').scrollTop = 0; break;
+      case 'map-cat':
+        state.category = t.dataset.cat; state.selected = null;
+        state.highlight = state.category !== 'All' || !!state.query.trim();
+        renderSheet(); applyBoothStates(); break;
       case 'rail': var sec = $('#sec-' + (t.dataset.letter === '#' ? 'num' : t.dataset.letter)); if (sec) $('#results').scrollTop = sec.offsetTop; break;
       case 'show-results':
         state.highlight = true; state.selected = null; if (document.activeElement) document.activeElement.blur();

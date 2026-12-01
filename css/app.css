@@ -131,6 +131,8 @@ p, h1, h2, h3 { margin: 0; }
 .booth .lbl-name { display: none; }
 .names .booth.has-name .lbl-name { display: inline; }
 .names .booth.has-name .lbl-code { display: none; }
+/* Saved/visited booths carry a badge at the top-right: drop the name 5 units so the badge never covers it */
+.names .booth.has-name.saved .lbl-name, .names .booth.has-name.visited .lbl-name { transform: translateY(5px); }
 .overview .booth text, .overview .fp-stall text { display: none; }
 .overview .badge { display: none !important; }
 .pin, #markers { pointer-events: none; }
@@ -250,6 +252,13 @@ p, h1, h2, h3 { margin: 0; }
   background: var(--zone); color: var(--zone-fg); font-size: 16px; line-height: 20px; font-weight: 700;
 }
 .avatar.lg { width: 88px; height: 88px; font-size: 24px; line-height: 28px; }
+/* Photo avatar: Instagram picture with a hairline ring so white or black logos stay visible */
+.avatar { position: relative; overflow: hidden; }
+.avatar img { display: none; }
+.avatar.photo { background: var(--jcw-color-bg-subtle); }
+.avatar.photo .ini { display: none; }
+.avatar.photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.avatar.photo::after { content: ""; position: absolute; inset: 0; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--jcw-color-border-default); }
 
 /* Rows */
 .list-header {
@@ -324,6 +333,12 @@ p, h1, h2, h3 { margin: 0; }
 .detail.open { transform: none; }
 .detail-hero { background: var(--jcw-color-bg-cream); padding: calc(var(--safe-top) + 8px) 16px 20px; display: grid; gap: 10px; }
 .detail-hero .nav { height: 52px; display: flex; align-items: center; }
+/* Event photo banner behind the back button; the avatar overlaps its bottom edge */
+.detail-hero { position: relative; isolation: isolate; }
+.detail-banner { position: absolute; left: 0; right: 0; top: 0; height: calc(var(--safe-top) + 114px); z-index: -1; overflow: hidden; background: var(--jcw-color-bg-inverse); }
+.detail-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.detail-banner::after { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, .25); }
+.has-banner .avatar.lg { box-shadow: 0 0 0 3px #fff; }
 .loc-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .detail-actions { display: flex; gap: 8px; padding: 16px 16px 8px; }
 .detail-section { padding: 16px 16px 8px; display: grid; gap: 8px; }

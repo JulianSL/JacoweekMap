@@ -1,0 +1,68 @@
+# Pull the exhibitor list from jakartacoffeeweek.com every morning and redeploy when it changed.
+# Instagram avatars are not refreshed here (Instagram tends to block cloud servers);
+# run tools/fetch_avatars.py locally for those.
+name: Refresh exhibitor data
+
+on:
+  schedule:
+    - cron: "0 23 * * *"   # 06:00 in Jakarta (WIB)
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commit the refreshed data
+  pages: write      # ask GitHub Pages to rebuild
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch exhibitors from the website
+        run: python tools/build_data.py --fetch
+
+      - name: Did anything change?
+        id: diff
+        run: |
+          if git diff --quiet -- data/exhibitors.json js/exhibitors.js; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Exhibitor data unchanged."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git diff --stat -- data/exhibitors.json js/exhibitors.js
+          fi
+
+      - name: Bump the offline-cache data version
+        if: steps.diff.outputs.changed == 'true'
+        run: sed -i "s/^var DATA_VERSION = '[^']*'/var DATA_VERSION = '$(date -u +%Y-%m-%d-%H%M)'/" sw.js
+
+      - name: Smoke test the refreshed app
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+          npm test
+
+      - name: Commit and push
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/exhibitors.json js/exhibitors.js sw.js
+          git commit -m "Refresh exhibitor data from jakartacoffeeweek.com"
+          git push
+
+      - name: Rebuild GitHub Pages
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages rebuild request failed; the push may already have triggered it."
