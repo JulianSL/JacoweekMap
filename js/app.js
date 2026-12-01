@@ -331,10 +331,15 @@
     return '<span class="avatar z-' + e.zone + (lg ? ' lg' : '') + (img ? ' photo' : '') + '" aria-hidden="true"><span class="ini">' + esc(e.initials) + '</span>' + img + '</span>';
   }
   function pillHTML(label, zone) { return '<span class="pill z-' + zone + '">' + esc(label) + '</span>'; }
-  function exRowHTML(e, act) {
-    return '<button class="ex-row" data-act="' + (act || (onMap(e) ? 'locate' : 'detail')) + '" data-slug="' + e.slug + '">' + avatarHTML(e) +
+  function exRowHTML(e, act, swipe) {
+    var saved = inList(e.slug);
+    var row = '<button class="ex-row" data-act="' + (act || (onMap(e) ? 'locate' : 'detail')) + '" data-slug="' + e.slug + '">' + avatarHTML(e) +
       '<span class="txt"><span class="t-title truncate">' + esc(e.name) + '</span><span class="t-caption c-secondary">' + esc(e.category) + '</span></span>' +
-      pillHTML(e.booth, e.zone) + (inList(e.slug) ? '<span class="saved-ic" aria-label="In your Visit List">' + icon('bookmarkCheck', 20) + '</span>' : '') + '</button>';
+      pillHTML(e.booth, e.zone) + (saved ? '<span class="saved-ic" aria-label="In your Visit List">' + icon('bookmarkCheck', 20) + '</span>' : '') + '</button>';
+    if (!swipe) return row;
+    // Swipe left on the row to save it to the Visit List, or to remove it once saved
+    return '<div class="ex-swipe' + (saved ? ' saved' : '') + '" data-slug="' + e.slug + '"><span class="swipe-act" aria-hidden="true"><span>' +
+      (saved ? icon('trash', 22) + '<span class="t-tab">Remove</span>' : icon('bookmark', 22) + '<span class="t-tab">Save</span>') + '</span></span>' + row + '</div>';
   }
   function addBtnHTML(e) {
     return inList(e.slug)
@@ -389,7 +394,6 @@
   }
   function updateResults() {
     var box = $('#results'); if (!box) return;
-    var oldRail = sheetBody.querySelector('.index-rail'); if (oldRail) oldRail.remove();
     var res = results(), q = state.query.trim(), list;
     $('#count').textContent = filtering()
       ? plural(res.length, 'result') + (q ? ' for “' + q + '”' : '') + (state.category !== 'All' ? ' in ' + state.category : '')
@@ -400,23 +404,18 @@
     $('#q-wrap').classList.toggle('filled', !!state.query);
     $('#q-wrap .clear-btn').hidden = !state.query;
     if (!res.length) {
-      box.classList.remove('with-rail');
       box.innerHTML = emptyHTML('searchOff', 'No exhibitors found', q ? 'Nothing matches “' + q + '”. Try another name, or a booth code like C48.' : 'No exhibitors in this category.');
       return;
     }
     var foot = '<p class="footnote t-caption c-secondary">Unofficial guide · exhibitor info from jakartacoffeeweek.com (updated ' + esc(D.updated) + ')</p>';
-    if (q) { box.classList.remove('with-rail'); list = res.map(function (e) { return exRowHTML(e); }).join(''); box.innerHTML = list + '<div style="height:72px"></div>' + foot; return; }
+    if (q) { list = res.map(function (e) { return exRowHTML(e, null, true); }).join(''); box.innerHTML = list + '<div style="height:72px"></div>' + foot; return; }
     var groups = {}, order = [];
     res.forEach(function (e) { var ch = e.key.charAt(0).toUpperCase(); var L = /[A-Z]/.test(ch) ? ch : '#'; if (!groups[L]) { groups[L] = []; order.push(L); } groups[L].push(e); });
     order.sort(function (a, b) { return a === '#' ? -1 : b === '#' ? 1 : a < b ? -1 : 1; });
-    box.classList.add('with-rail');
     box.innerHTML = order.map(function (L) {
-      return '<div class="list-header t-label" id="sec-' + (L === '#' ? 'num' : L) + '"><span>' + L + '</span><span class="t-caption">' + groups[L].length + '</span></div>' +
-        groups[L].map(function (e) { return exRowHTML(e); }).join('');
-    }).join('') + (filtering() ? '<div style="height:72px"></div>' : '') + foot +
-      '<nav class="index-rail" aria-label="Jump to letter">' + order.map(function (L) { return '<button data-act="rail" data-letter="' + L + '">' + L + '</button>'; }).join('') + '</nav>';
-    // keep the rail fixed while the list scrolls
-    var rail = box.querySelector('.index-rail'); box.parentNode.appendChild(rail);
+      return '<div class="list-header t-label"><span>' + L + '</span><span class="t-caption">' + groups[L].length + '</span></div>' +
+        groups[L].map(function (e) { return exRowHTML(e, null, true); }).join('');
+    }).join('') + (filtering() ? '<div style="height:72px"></div>' : '') + foot;
   }
   function renderSheet() {
     sheet.dataset.mode = state.sheet;
@@ -545,6 +544,48 @@
   }
   listEl.addEventListener('pointerup', endSwipe);
   listEl.addEventListener('pointercancel', endSwipe);
+
+  // Swipe left on an exhibitor row (browse / search list) to save it, or to remove it once saved.
+  // A full swipe acts on release: no button to tap, and the toast offers Undo.
+  var exSwipe = null, SWIPE_COMMIT = 96;
+  sheetBody.addEventListener('pointerdown', function (e) {
+    if (exSwipe && exSwipe.active) { setRowX(exSwipe.row, 0, true); exSwipe.wrap.classList.remove('swiping', 'armed'); }   // a second finger cancels the first swipe
+    exSwipe = null;
+    var row = e.target.closest('.ex-swipe .ex-row'); if (!row || e.button) return;
+    exSwipe = { row: row, wrap: row.parentNode, x0: e.clientX, y0: e.clientY, x: 0, active: false, id: e.pointerId };
+  });
+  sheetBody.addEventListener('pointermove', function (e) {
+    var s = exSwipe; if (!s || e.pointerId !== s.id) return;
+    var dx = e.clientX - s.x0, dy = e.clientY - s.y0;
+    if (!s.active) {
+      if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) { exSwipe = null; return; }
+      if (dx > -8) return;   // left swipes only
+      s.active = true; s.wrap.classList.add('swiping');
+      try { s.row.setPointerCapture(e.pointerId); } catch (err) {}
+    }
+    s.x = Math.min(0, dx);
+    setRowX(s.row, s.x, false);
+    s.wrap.classList.toggle('armed', s.x < -SWIPE_COMMIT);
+  });
+  function endExSwipe(e) {
+    var s = exSwipe; if (!s || e.pointerId !== s.id) return;
+    exSwipe = null; if (!s.active) return;
+    suppressClick = true; setTimeout(function () { suppressClick = false; }, 250);
+    var commit = s.x < -SWIPE_COMMIT;
+    setRowX(s.row, 0, true);
+    setTimeout(function () {
+      s.wrap.classList.remove('swiping', 'armed');
+      if (commit) swipeToggle(s.wrap.dataset.slug);
+    }, 250);
+  }
+  sheetBody.addEventListener('pointerup', endExSwipe);
+  sheetBody.addEventListener('pointercancel', endExSwipe);
+  function swipeToggle(slug) {
+    if (!bySlug[slug]) return;
+    if (inList(slug)) { removeFromList(slug); return; }
+    addToList(slug, true);
+    toast('Added to your Visit List', 'Undo', function () { delete state.visit[slug]; refreshAll(); });
+  }
 
   // ---------- Visit List actions ----------
   function refreshAll() {
@@ -692,7 +733,6 @@
         state.category = t.dataset.cat; state.selected = null;
         state.highlight = state.category !== 'All' || !!state.query.trim();
         renderSheet(); applyBoothStates(); break;
-      case 'rail': var sec = $('#sec-' + (t.dataset.letter === '#' ? 'num' : t.dataset.letter)); if (sec) $('#results').scrollTop = sec.offsetTop; break;
       case 'show-results':
         state.highlight = true; state.selected = null; if (document.activeElement) document.activeElement.blur();
         setSheet('peek'); applyBoothStates();

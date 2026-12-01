@@ -60,7 +60,39 @@ test('category chip on the map dims other booths', async ({ page }) => {
   await expect(page.locator('#plan .booth.dimmed')).toHaveCount(0);
 });
 
-test('legend folds and unfolds', async ({ page }) => {
+test('swipe left on a browse row saves it, swipe again removes it', async ({ page }) => {
+  await page.locator('[data-act=browse]').click();
+  await expect(page.locator('.index-rail')).toHaveCount(0);
+  const wrap = page.locator('#results .ex-swipe').first();
+  const settled = async () => {   // wait for the sheet to finish sliding up
+    let a = await wrap.boundingBox(), b;
+    for (;;) { await page.waitForTimeout(100); b = await wrap.boundingBox(); if (b.y === a.y) return b; a = b; }
+  };
+  const swipeLeft = async () => {
+    const box = await settled();
+    const y = box.y + box.height / 2;
+    await page.mouse.move(box.x + box.width - 40, y);
+    await page.mouse.down();
+    for (let i = 1; i <= 10; i++) await page.mouse.move(box.x + box.width - 40 - i * 18, y);
+    await page.mouse.up();
+  };
+  await swipeLeft();
+  await expect(page.locator('#tab-badge')).toHaveText('1');
+  await expect(wrap).toHaveClass(/saved/);
+  await expect(wrap.locator('.saved-ic')).toBeVisible();
+  await expect(page.locator('#detail')).toBeHidden();   // the swipe didn't also open the row
+  await swipeLeft();
+  await expect(page.locator('#tab-badge')).toBeHidden();
+  await expect(wrap).not.toHaveClass(/saved/);
+  // A short drag does nothing
+  const box = await settled();
+  await page.mouse.move(box.x + box.width - 40, box.y + 30); await page.mouse.down();
+  await page.mouse.move(box.x + box.width - 80, box.y + 30, { steps: 4 }); await page.mouse.up();
+  await page.waitForTimeout(400);
+  await expect(page.locator('#tab-badge')).toBeHidden();
+});
+
+test('legend folds and unfolds',async ({ page }) => {
   const legend = page.locator('#legend');
   const toggle = page.locator('#legend-toggle');
   const open = !(await legend.evaluate(l => l.classList.contains('closed')));

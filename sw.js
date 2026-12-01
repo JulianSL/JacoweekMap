@@ -3,7 +3,7 @@
    Every network fetch skips the browser's HTTP cache (GitHub Pages lets it keep files for
    10 minutes), otherwise a new version could be installed with a mix of old and new files. */
 var DATA_VERSION = '2026-12-01';   // set by the daily data-refresh workflow when exhibitor data changes
-var VERSION = 'jcw-booth-finder-v9-' + DATA_VERSION;
+var VERSION = 'jcw-booth-finder-v10-' + DATA_VERSION;
 var ASSETS = [
   './', './index.html', './css/app.css',
   './js/icons.js', './js/floorplan.js', './js/exhibitors.js', './js/app.js',

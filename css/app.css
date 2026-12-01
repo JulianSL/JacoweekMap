@@ -271,13 +271,19 @@ p, h1, h2, h3 { margin: 0; }
 }
 .ex-row:active { background: var(--jcw-color-bg-subtle); }
 .ex-row .txt { flex: 1; min-width: 0; display: grid; gap: 2px; }
-.ex-row .saved-ic { color: var(--jcw-color-text-accent); }
-.with-rail .ex-row { padding-right: 28px; }
-.index-rail {
-  position: absolute; right: 2px; top: calc(50% + 64px); transform: translateY(-50%); z-index: 2; display: flex; flex-direction: column; align-items: center;
-  font-size: 11px; line-height: 14px; font-weight: 700; color: var(--jcw-color-text-accent); padding: 4px 2px; touch-action: none;
+.ex-row .saved-ic { color: var(--jcw-color-text-success); }
+/* Swipe left to save (green) or remove (red); the colour shows only while the row is dragged */
+.ex-swipe { position: relative; overflow: hidden; }
+.ex-swipe .ex-row { position: relative; touch-action: pan-y; user-select: none; -webkit-user-select: none; transition: transform .25s var(--ease); }
+.ex-swipe .ex-row.dragging { transition: none; }
+.swipe-act {
+  position: absolute; inset: 0; display: none; justify-content: flex-end; align-items: stretch; color: #fff;
+  background: var(--jcw-color-bg-success);
 }
-.index-rail button { width: 20px; height: 15px; line-height: 15px; font-size: 11px; font-weight: 700; color: inherit; }
+.ex-swipe.saved .swipe-act { background: var(--jcw-color-bg-danger); }
+.ex-swipe.swiping .swipe-act { display: flex; }
+.swipe-act > span { width: 120px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; opacity: .7; transition: opacity .15s, transform .15s var(--ease); }
+.ex-swipe.armed .swipe-act > span { opacity: 1; transform: scale(1.1); }
 .footnote { padding: 20px 16px 28px; text-align: center; }
 
 /* Booth card */
